@@ -1,0 +1,4090 @@
+{
+  "schema_version": 1,
+  "n_firms": 250,
+  "n_total_candidates": 2333,
+  "firms": [
+    {
+      "ticker": "AUR",
+      "legal_name": "AURORA INNOVATION INC CLASS A",
+      "base": "aurora innovation",
+      "candidates": [
+        "AURORA INNOVATION INC CLASS A",
+        "Aurora Innovation",
+        "Aurora Innovation Inc.",
+        "Aurora Innovation Inc",
+        "Aurora Innovation Corp.",
+        "Aurora Innovation Corporation",
+        "Aurora Innovation Ltd.",
+        "Aurora Innovation Holdings",
+        "Aurora Innovation Group",
+        "AURORA INNOVATION CORP"
+      ]
+    },
+    {
+      "ticker": "ROIV",
+      "legal_name": "ROIVANT SCIENCES LTD",
+      "base": "roivant sciences",
+      "candidates": [
+        "ROIVANT SCIENCES LTD",
+        "Roivant Sciences",
+        "Roivant Sciences Inc.",
+        "Roivant Sciences Inc",
+        "Roivant Sciences Corp.",
+        "Roivant Sciences Corporation",
+        "Roivant Sciences Ltd.",
+        "Roivant Sciences Holdings",
+        "Roivant Sciences Group",
+        "ROIVANT SCIENCES CORP"
+      ]
+    },
+    {
+      "ticker": "DJT",
+      "legal_name": "TRUMP MEDIA TECHNOLOGY GROUP CORP",
+      "base": "trump media technology",
+      "candidates": [
+        "TRUMP MEDIA TECHNOLOGY GROUP CORP",
+        "Trump Media Technology",
+        "Trump Media Technology Inc.",
+        "Trump Media Technology Inc",
+        "Trump Media Technology Corp.",
+        "Trump Media Technology Corporation",
+        "Trump Media Technology Ltd.",
+        "Trump Media Technology Holdings",
+        "Trump Media Technology Group",
+        "TRUMP MEDIA TECHNOLOGY CORP"
+      ]
+    },
+    {
+      "ticker": "ASTS",
+      "legal_name": "AST SPACEMOBILE INC CLASS A",
+      "base": "ast spacemobile",
+      "candidates": [
+        "AST SPACEMOBILE INC CLASS A",
+        "Ast Spacemobile",
+        "Ast Spacemobile Inc.",
+        "Ast Spacemobile Inc",
+        "Ast Spacemobile Corp.",
+        "Ast Spacemobile Corporation",
+        "Ast Spacemobile Ltd.",
+        "Ast Spacemobile Holdings",
+        "Ast Spacemobile Group",
+        "AST SPACEMOBILE CORP"
+      ]
+    },
+    {
+      "ticker": "MRNA",
+      "legal_name": "MODERNA INC",
+      "base": "moderna",
+      "candidates": [
+        "MODERNA INC",
+        "Moderna",
+        "Moderna Inc.",
+        "Moderna Corp.",
+        "Moderna Corporation",
+        "Moderna Ltd.",
+        "Moderna Holdings",
+        "Moderna Group",
+        "MODERNA CORP"
+      ]
+    },
+    {
+      "ticker": "INSM",
+      "legal_name": "INSMED INC",
+      "base": "insmed",
+      "candidates": [
+        "INSMED INC",
+        "Insmed",
+        "Insmed Inc.",
+        "Insmed Corp.",
+        "Insmed Corporation",
+        "Insmed Ltd.",
+        "Insmed Holdings",
+        "Insmed Group",
+        "INSMED CORP"
+      ]
+    },
+    {
+      "ticker": "RARE",
+      "legal_name": "ULTRAGENYX PHARMACEUTICAL INC",
+      "base": "ultragenyx pharmaceutical",
+      "candidates": [
+        "ULTRAGENYX PHARMACEUTICAL INC",
+        "Ultragenyx Pharmaceutical",
+        "Ultragenyx Pharmaceutical Inc.",
+        "Ultragenyx Pharmaceutical Corp.",
+        "Ultragenyx Pharmaceutical Corporation",
+        "Ultragenyx Pharmaceutical Ltd.",
+        "Ultragenyx Pharmaceutical Holdings",
+        "Ultragenyx Pharmaceutical Group",
+        "ULTRAGENYX PHARMACEUTICAL CORP"
+      ]
+    },
+    {
+      "ticker": "IONS",
+      "legal_name": "IONIS PHARMACEUTICALS INC",
+      "base": "ionis pharmaceuticals",
+      "candidates": [
+        "IONIS PHARMACEUTICALS INC",
+        "Ionis Pharmaceuticals",
+        "Ionis Pharmaceuticals Inc.",
+        "Ionis Pharmaceuticals Corp.",
+        "Ionis Pharmaceuticals Corporation",
+        "Ionis Pharmaceuticals Ltd.",
+        "Ionis Pharmaceuticals Holdings",
+        "Ionis Pharmaceuticals Group",
+        "IONIS PHARMACEUTICALS CORP"
+      ]
+    },
+    {
+      "ticker": "LCID",
+      "legal_name": "LUCID GROUP INC",
+      "base": "lucid",
+      "candidates": [
+        "LUCID GROUP INC",
+        "Lucid",
+        "Lucid Inc.",
+        "Lucid Inc",
+        "Lucid Corp.",
+        "Lucid Corporation",
+        "Lucid Ltd.",
+        "Lucid Holdings",
+        "Lucid Group",
+        "LUCID CORP"
+      ]
+    },
+    {
+      "ticker": "SRPT",
+      "legal_name": "SAREPTA THERAPEUTICS INC",
+      "base": "sarepta therapeutics",
+      "candidates": [
+        "SAREPTA THERAPEUTICS INC",
+        "Sarepta Therapeutics",
+        "Sarepta Therapeutics Inc.",
+        "Sarepta Therapeutics Corp.",
+        "Sarepta Therapeutics Corporation",
+        "Sarepta Therapeutics Ltd.",
+        "Sarepta Therapeutics Holdings",
+        "Sarepta Therapeutics Group",
+        "SAREPTA THERAPEUTICS CORP"
+      ]
+    },
+    {
+      "ticker": "TEAM",
+      "legal_name": "ATLASSIAN CORP CLASS A",
+      "base": "atlassian",
+      "candidates": [
+        "ATLASSIAN CORP CLASS A",
+        "Atlassian",
+        "Atlassian Inc.",
+        "Atlassian Inc",
+        "Atlassian Corp.",
+        "Atlassian Corporation",
+        "Atlassian Ltd.",
+        "Atlassian Holdings",
+        "Atlassian Group",
+        "ATLASSIAN CORP"
+      ]
+    },
+    {
+      "ticker": "U",
+      "legal_name": "UNITY SOFTWARE INC",
+      "base": "unity software",
+      "candidates": [
+        "UNITY SOFTWARE INC",
+        "Unity Software",
+        "Unity Software Inc.",
+        "Unity Software Corp.",
+        "Unity Software Corporation",
+        "Unity Software Ltd.",
+        "Unity Software Holdings",
+        "Unity Software Group",
+        "UNITY SOFTWARE CORP"
+      ]
+    },
+    {
+      "ticker": "DDOG",
+      "legal_name": "DATADOG INC CLASS A",
+      "base": "datadog",
+      "candidates": [
+        "DATADOG INC CLASS A",
+        "Datadog",
+        "Datadog Inc.",
+        "Datadog Inc",
+        "Datadog Corp.",
+        "Datadog Corporation",
+        "Datadog Ltd.",
+        "Datadog Holdings",
+        "Datadog Group",
+        "DATADOG CORP"
+      ]
+    },
+    {
+      "ticker": "RKLB",
+      "legal_name": "ROCKET LAB CORP",
+      "base": "rocket lab",
+      "candidates": [
+        "ROCKET LAB CORP",
+        "Rocket Lab",
+        "Rocket Lab Inc.",
+        "Rocket Lab Inc",
+        "Rocket Lab Corp.",
+        "Rocket Lab Corporation",
+        "Rocket Lab Ltd.",
+        "Rocket Lab Holdings",
+        "Rocket Lab Group"
+      ]
+    },
+    {
+      "ticker": "SNOW",
+      "legal_name": "SNOWFLAKE INC",
+      "base": "snowflake",
+      "candidates": [
+        "SNOWFLAKE INC",
+        "Snowflake",
+        "Snowflake Inc.",
+        "Snowflake Corp.",
+        "Snowflake Corporation",
+        "Snowflake Ltd.",
+        "Snowflake Holdings",
+        "Snowflake Group",
+        "SNOWFLAKE CORP"
+      ]
+    },
+    {
+      "ticker": "REGN",
+      "legal_name": "REGENERON PHARMACEUTICALS INC",
+      "base": "regeneron pharmaceuticals",
+      "candidates": [
+        "REGENERON PHARMACEUTICALS INC",
+        "Regeneron Pharmaceuticals",
+        "Regeneron Pharmaceuticals Inc.",
+        "Regeneron Pharmaceuticals Corp.",
+        "Regeneron Pharmaceuticals Corporation",
+        "Regeneron Pharmaceuticals Ltd.",
+        "Regeneron Pharmaceuticals Holdings",
+        "Regeneron Pharmaceuticals Group",
+        "REGENERON PHARMACEUTICALS CORP"
+      ]
+    },
+    {
+      "ticker": "INCY",
+      "legal_name": "INCYTE CORP",
+      "base": "incyte",
+      "candidates": [
+        "INCYTE CORP",
+        "Incyte",
+        "Incyte Inc.",
+        "Incyte Inc",
+        "Incyte Corp.",
+        "Incyte Corporation",
+        "Incyte Ltd.",
+        "Incyte Holdings",
+        "Incyte Group"
+      ]
+    },
+    {
+      "ticker": "LSCC",
+      "legal_name": "LATTICE SEMICONDUCTOR CORP",
+      "base": "lattice semiconductor",
+      "candidates": [
+        "LATTICE SEMICONDUCTOR CORP",
+        "Lattice Semiconductor",
+        "Lattice Semiconductor Inc.",
+        "Lattice Semiconductor Inc",
+        "Lattice Semiconductor Corp.",
+        "Lattice Semiconductor Corporation",
+        "Lattice Semiconductor Ltd.",
+        "Lattice Semiconductor Holdings",
+        "Lattice Semiconductor Group"
+      ]
+    },
+    {
+      "ticker": "ALAB",
+      "legal_name": "ASTERA LABS INC",
+      "base": "astera labs",
+      "candidates": [
+        "ASTERA LABS INC",
+        "Astera Labs",
+        "Astera Labs Inc.",
+        "Astera Labs Corp.",
+        "Astera Labs Corporation",
+        "Astera Labs Ltd.",
+        "Astera Labs Holdings",
+        "Astera Labs Group",
+        "ASTERA LABS CORP"
+      ]
+    },
+    {
+      "ticker": "EXEL",
+      "legal_name": "EXELIXIS INC",
+      "base": "exelixis",
+      "candidates": [
+        "EXELIXIS INC",
+        "Exelixis",
+        "Exelixis Inc.",
+        "Exelixis Corp.",
+        "Exelixis Corporation",
+        "Exelixis Ltd.",
+        "Exelixis Holdings",
+        "Exelixis Group",
+        "EXELIXIS CORP"
+      ]
+    },
+    {
+      "ticker": "RDDT",
+      "legal_name": "REDDIT INC CLASS A",
+      "base": "reddit",
+      "candidates": [
+        "REDDIT INC CLASS A",
+        "Reddit",
+        "Reddit Inc.",
+        "Reddit Inc",
+        "Reddit Corp.",
+        "Reddit Corporation",
+        "Reddit Ltd.",
+        "Reddit Holdings",
+        "Reddit Group",
+        "REDDIT CORP"
+      ]
+    },
+    {
+      "ticker": "ALNY",
+      "legal_name": "ALNYLAM PHARMACEUTICALS INC",
+      "base": "alnylam pharmaceuticals",
+      "candidates": [
+        "ALNYLAM PHARMACEUTICALS INC",
+        "Alnylam Pharmaceuticals",
+        "Alnylam Pharmaceuticals Inc.",
+        "Alnylam Pharmaceuticals Corp.",
+        "Alnylam Pharmaceuticals Corporation",
+        "Alnylam Pharmaceuticals Ltd.",
+        "Alnylam Pharmaceuticals Holdings",
+        "Alnylam Pharmaceuticals Group",
+        "ALNYLAM PHARMACEUTICALS CORP"
+      ]
+    },
+    {
+      "ticker": "NBIX",
+      "legal_name": "NEUROCRINE BIOSCIENCES INC",
+      "base": "neurocrine biosciences",
+      "candidates": [
+        "NEUROCRINE BIOSCIENCES INC",
+        "Neurocrine Biosciences",
+        "Neurocrine Biosciences Inc.",
+        "Neurocrine Biosciences Corp.",
+        "Neurocrine Biosciences Corporation",
+        "Neurocrine Biosciences Ltd.",
+        "Neurocrine Biosciences Holdings",
+        "Neurocrine Biosciences Group",
+        "NEUROCRINE BIOSCIENCES CORP"
+      ]
+    },
+    {
+      "ticker": "SNPS",
+      "legal_name": "SYNOPSYS INC",
+      "base": "synopsys",
+      "candidates": [
+        "SYNOPSYS INC",
+        "Synopsys",
+        "Synopsys Inc.",
+        "Synopsys Corp.",
+        "Synopsys Corporation",
+        "Synopsys Ltd.",
+        "Synopsys Holdings",
+        "Synopsys Group",
+        "SYNOPSYS CORP"
+      ]
+    },
+    {
+      "ticker": "EA",
+      "legal_name": "ELECTRONIC ARTS INC",
+      "base": "electronic arts",
+      "candidates": [
+        "ELECTRONIC ARTS INC",
+        "Electronic Arts",
+        "Electronic Arts Inc.",
+        "Electronic Arts Corp.",
+        "Electronic Arts Corporation",
+        "Electronic Arts Ltd.",
+        "Electronic Arts Holdings",
+        "Electronic Arts Group",
+        "ELECTRONIC ARTS CORP"
+      ]
+    },
+    {
+      "ticker": "PINS",
+      "legal_name": "PINTEREST INC CLASS A",
+      "base": "pinterest",
+      "candidates": [
+        "PINTEREST INC CLASS A",
+        "Pinterest",
+        "Pinterest Inc.",
+        "Pinterest Inc",
+        "Pinterest Corp.",
+        "Pinterest Corporation",
+        "Pinterest Ltd.",
+        "Pinterest Holdings",
+        "Pinterest Group",
+        "PINTEREST CORP"
+      ]
+    },
+    {
+      "ticker": "VRTX",
+      "legal_name": "VERTEX PHARMACEUTICALS INC",
+      "base": "vertex pharmaceuticals",
+      "candidates": [
+        "VERTEX PHARMACEUTICALS INC",
+        "Vertex Pharmaceuticals",
+        "Vertex Pharmaceuticals Inc.",
+        "Vertex Pharmaceuticals Corp.",
+        "Vertex Pharmaceuticals Corporation",
+        "Vertex Pharmaceuticals Ltd.",
+        "Vertex Pharmaceuticals Holdings",
+        "Vertex Pharmaceuticals Group",
+        "VERTEX PHARMACEUTICALS CORP"
+      ]
+    },
+    {
+      "ticker": "CORT",
+      "legal_name": "CORCEPT THERAPEUTICS INC",
+      "base": "corcept therapeutics",
+      "candidates": [
+        "CORCEPT THERAPEUTICS INC",
+        "Corcept Therapeutics",
+        "Corcept Therapeutics Inc.",
+        "Corcept Therapeutics Corp.",
+        "Corcept Therapeutics Corporation",
+        "Corcept Therapeutics Ltd.",
+        "Corcept Therapeutics Holdings",
+        "Corcept Therapeutics Group",
+        "CORCEPT THERAPEUTICS CORP"
+      ]
+    },
+    {
+      "ticker": "CDNS",
+      "legal_name": "CADENCE DESIGN SYSTEMS INC",
+      "base": "cadence design systems",
+      "candidates": [
+        "CADENCE DESIGN SYSTEMS INC",
+        "Cadence Design Systems",
+        "Cadence Design Systems Inc.",
+        "Cadence Design Systems Corp.",
+        "Cadence Design Systems Corporation",
+        "Cadence Design Systems Ltd.",
+        "Cadence Design Systems Holdings",
+        "Cadence Design Systems Group",
+        "CADENCE DESIGN SYSTEMS CORP"
+      ]
+    },
+    {
+      "ticker": "S",
+      "legal_name": "SENTINELONE INC CLASS A",
+      "base": "sentinelone",
+      "candidates": [
+        "SENTINELONE INC CLASS A",
+        "Sentinelone",
+        "Sentinelone Inc.",
+        "Sentinelone Inc",
+        "Sentinelone Corp.",
+        "Sentinelone Corporation",
+        "Sentinelone Ltd.",
+        "Sentinelone Holdings",
+        "Sentinelone Group",
+        "SENTINELONE CORP"
+      ]
+    },
+    {
+      "ticker": "RBLX",
+      "legal_name": "ROBLOX CORP CLASS A",
+      "base": "roblox",
+      "candidates": [
+        "ROBLOX CORP CLASS A",
+        "Roblox",
+        "Roblox Inc.",
+        "Roblox Inc",
+        "Roblox Corp.",
+        "Roblox Corporation",
+        "Roblox Ltd.",
+        "Roblox Holdings",
+        "Roblox Group",
+        "ROBLOX CORP"
+      ]
+    },
+    {
+      "ticker": "RIVN",
+      "legal_name": "RIVIAN AUTOMOTIVE INC CLASS A",
+      "base": "rivian automotive",
+      "candidates": [
+        "RIVIAN AUTOMOTIVE INC CLASS A",
+        "Rivian Automotive",
+        "Rivian Automotive Inc.",
+        "Rivian Automotive Inc",
+        "Rivian Automotive Corp.",
+        "Rivian Automotive Corporation",
+        "Rivian Automotive Ltd.",
+        "Rivian Automotive Holdings",
+        "Rivian Automotive Group",
+        "RIVIAN AUTOMOTIVE CORP"
+      ]
+    },
+    {
+      "ticker": "DUOL",
+      "legal_name": "DUOLINGO INC CLASS A",
+      "base": "duolingo",
+      "candidates": [
+        "DUOLINGO INC CLASS A",
+        "Duolingo",
+        "Duolingo Inc.",
+        "Duolingo Inc",
+        "Duolingo Corp.",
+        "Duolingo Corporation",
+        "Duolingo Ltd.",
+        "Duolingo Holdings",
+        "Duolingo Group",
+        "DUOLINGO CORP"
+      ]
+    },
+    {
+      "ticker": "APLS",
+      "legal_name": "APELLIS PHARMACEUTICALS INC",
+      "base": "apellis pharmaceuticals",
+      "candidates": [
+        "APELLIS PHARMACEUTICALS INC",
+        "Apellis Pharmaceuticals",
+        "Apellis Pharmaceuticals Inc.",
+        "Apellis Pharmaceuticals Corp.",
+        "Apellis Pharmaceuticals Corporation",
+        "Apellis Pharmaceuticals Ltd.",
+        "Apellis Pharmaceuticals Holdings",
+        "Apellis Pharmaceuticals Group",
+        "APELLIS PHARMACEUTICALS CORP"
+      ]
+    },
+    {
+      "ticker": "MDB",
+      "legal_name": "MONGODB INC CLASS A",
+      "base": "mongodb",
+      "candidates": [
+        "MONGODB INC CLASS A",
+        "Mongodb",
+        "Mongodb Inc.",
+        "Mongodb Inc",
+        "Mongodb Corp.",
+        "Mongodb Corporation",
+        "Mongodb Ltd.",
+        "Mongodb Holdings",
+        "Mongodb Group",
+        "MONGODB CORP"
+      ]
+    },
+    {
+      "ticker": "DBX",
+      "legal_name": "DROPBOX INC CLASS A",
+      "base": "dropbox",
+      "candidates": [
+        "DROPBOX INC CLASS A",
+        "Dropbox",
+        "Dropbox Inc.",
+        "Dropbox Inc",
+        "Dropbox Corp.",
+        "Dropbox Corporation",
+        "Dropbox Ltd.",
+        "Dropbox Holdings",
+        "Dropbox Group",
+        "DROPBOX CORP"
+      ]
+    },
+    {
+      "ticker": "NTNX",
+      "legal_name": "NUTANIX INC CLASS A",
+      "base": "nutanix",
+      "candidates": [
+        "NUTANIX INC CLASS A",
+        "Nutanix",
+        "Nutanix Inc.",
+        "Nutanix Inc",
+        "Nutanix Corp.",
+        "Nutanix Corporation",
+        "Nutanix Ltd.",
+        "Nutanix Holdings",
+        "Nutanix Group",
+        "NUTANIX CORP"
+      ]
+    },
+    {
+      "ticker": "HUBS",
+      "legal_name": "HUBSPOT INC",
+      "base": "hubspot",
+      "candidates": [
+        "HUBSPOT INC",
+        "Hubspot",
+        "Hubspot Inc.",
+        "Hubspot Corp.",
+        "Hubspot Corporation",
+        "Hubspot Ltd.",
+        "Hubspot Holdings",
+        "Hubspot Group",
+        "HUBSPOT CORP"
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "legal_name": "CROWDSTRIKE HOLDINGS INC CLASS A",
+      "base": "crowdstrike",
+      "candidates": [
+        "CROWDSTRIKE HOLDINGS INC CLASS A",
+        "Crowdstrike",
+        "Crowdstrike Inc.",
+        "Crowdstrike Inc",
+        "Crowdstrike Corp.",
+        "Crowdstrike Corporation",
+        "Crowdstrike Ltd.",
+        "Crowdstrike Holdings",
+        "Crowdstrike Group",
+        "CROWDSTRIKE CORP"
+      ]
+    },
+    {
+      "ticker": "GTLB",
+      "legal_name": "GITLAB INC CLASS A",
+      "base": "gitlab",
+      "candidates": [
+        "GITLAB INC CLASS A",
+        "Gitlab",
+        "Gitlab Inc.",
+        "Gitlab Inc",
+        "Gitlab Corp.",
+        "Gitlab Corporation",
+        "Gitlab Ltd.",
+        "Gitlab Holdings",
+        "Gitlab Group",
+        "GITLAB CORP"
+      ]
+    },
+    {
+      "ticker": "BMRN",
+      "legal_name": "BIOMARIN PHARMACEUTICAL INC",
+      "base": "biomarin pharmaceutical",
+      "candidates": [
+        "BIOMARIN PHARMACEUTICAL INC",
+        "Biomarin Pharmaceutical",
+        "Biomarin Pharmaceutical Inc.",
+        "Biomarin Pharmaceutical Corp.",
+        "Biomarin Pharmaceutical Corporation",
+        "Biomarin Pharmaceutical Ltd.",
+        "Biomarin Pharmaceutical Holdings",
+        "Biomarin Pharmaceutical Group",
+        "BIOMARIN PHARMACEUTICAL CORP"
+      ]
+    },
+    {
+      "ticker": "META",
+      "legal_name": "META PLATFORMS INC CLASS A",
+      "base": "meta platforms",
+      "candidates": [
+        "META PLATFORMS INC CLASS A",
+        "Meta Platforms",
+        "Meta Platforms Inc.",
+        "Meta Platforms Inc",
+        "Meta Platforms Corp.",
+        "Meta Platforms Corporation",
+        "Meta Platforms Ltd.",
+        "Meta Platforms Holdings",
+        "Meta Platforms Group",
+        "META PLATFORMS CORP"
+      ]
+    },
+    {
+      "ticker": "RBRK",
+      "legal_name": "RUBRIK INC CLASS A",
+      "base": "rubrik",
+      "candidates": [
+        "RUBRIK INC CLASS A",
+        "Rubrik",
+        "Rubrik Inc.",
+        "Rubrik Inc",
+        "Rubrik Corp.",
+        "Rubrik Corporation",
+        "Rubrik Ltd.",
+        "Rubrik Holdings",
+        "Rubrik Group",
+        "RUBRIK CORP"
+      ]
+    },
+    {
+      "ticker": "WDAY",
+      "legal_name": "WORKDAY INC CLASS A",
+      "base": "workday",
+      "candidates": [
+        "WORKDAY INC CLASS A",
+        "Workday",
+        "Workday Inc.",
+        "Workday Inc",
+        "Workday Corp.",
+        "Workday Corporation",
+        "Workday Ltd.",
+        "Workday Holdings",
+        "Workday Group",
+        "WORKDAY CORP"
+      ]
+    },
+    {
+      "ticker": "PCOR",
+      "legal_name": "PROCORE TECHNOLOGIES INC",
+      "base": "procore technologies",
+      "candidates": [
+        "PROCORE TECHNOLOGIES INC",
+        "Procore Technologies",
+        "Procore Technologies Inc.",
+        "Procore Technologies Corp.",
+        "Procore Technologies Corporation",
+        "Procore Technologies Ltd.",
+        "Procore Technologies Holdings",
+        "Procore Technologies Group",
+        "PROCORE TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "NTRA",
+      "legal_name": "NATERA INC",
+      "base": "natera",
+      "candidates": [
+        "NATERA INC",
+        "Natera",
+        "Natera Inc.",
+        "Natera Corp.",
+        "Natera Corporation",
+        "Natera Ltd.",
+        "Natera Holdings",
+        "Natera Group",
+        "NATERA CORP"
+      ]
+    },
+    {
+      "ticker": "P",
+      "legal_name": "EVERPURE INC CLASS A",
+      "base": "everpure",
+      "candidates": [
+        "EVERPURE INC CLASS A",
+        "Everpure",
+        "Everpure Inc.",
+        "Everpure Inc",
+        "Everpure Corp.",
+        "Everpure Corporation",
+        "Everpure Ltd.",
+        "Everpure Holdings",
+        "Everpure Group",
+        "EVERPURE CORP"
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "legal_name": "INTEL CORPORATION CORP",
+      "base": "intel",
+      "candidates": [
+        "INTEL CORPORATION CORP",
+        "Intel",
+        "Intel Inc.",
+        "Intel Inc",
+        "Intel Corp.",
+        "Intel Corporation",
+        "Intel Ltd.",
+        "Intel Holdings",
+        "Intel Group",
+        "INTEL CORP"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "legal_name": "MARVELL TECHNOLOGY INC",
+      "base": "marvell technology",
+      "candidates": [
+        "MARVELL TECHNOLOGY INC",
+        "Marvell Technology",
+        "Marvell Technology Inc.",
+        "Marvell Technology Corp.",
+        "Marvell Technology Corporation",
+        "Marvell Technology Ltd.",
+        "Marvell Technology Holdings",
+        "Marvell Technology Group",
+        "MARVELL TECHNOLOGY CORP"
+      ]
+    },
+    {
+      "ticker": "MTSI",
+      "legal_name": "MACOM TECHNOLOGY SOLUTIONS INC",
+      "base": "macom technology solutions",
+      "candidates": [
+        "MACOM TECHNOLOGY SOLUTIONS INC",
+        "Macom Technology Solutions",
+        "Macom Technology Solutions Inc.",
+        "Macom Technology Solutions Corp.",
+        "Macom Technology Solutions Corporation",
+        "Macom Technology Solutions Ltd.",
+        "Macom Technology Solutions Holdings",
+        "Macom Technology Solutions Group",
+        "MACOM TECHNOLOGY SOLUTIONS CORP"
+      ]
+    },
+    {
+      "ticker": "ZS",
+      "legal_name": "ZSCALER INC",
+      "base": "zscaler",
+      "candidates": [
+        "ZSCALER INC",
+        "Zscaler",
+        "Zscaler Inc.",
+        "Zscaler Corp.",
+        "Zscaler Corporation",
+        "Zscaler Ltd.",
+        "Zscaler Holdings",
+        "Zscaler Group",
+        "ZSCALER CORP"
+      ]
+    },
+    {
+      "ticker": "TEM",
+      "legal_name": "TEMPUS AI INC CLASS A",
+      "base": "tempus ai",
+      "candidates": [
+        "TEMPUS AI INC CLASS A",
+        "Tempus Ai",
+        "Tempus Ai Inc.",
+        "Tempus Ai Inc",
+        "Tempus Ai Corp.",
+        "Tempus Ai Corporation",
+        "Tempus Ai Ltd.",
+        "Tempus Ai Holdings",
+        "Tempus Ai Group",
+        "TEMPUS AI CORP"
+      ]
+    },
+    {
+      "ticker": "ALGM",
+      "legal_name": "ALLEGRO MICROSYSTEMS INC",
+      "base": "allegro microsystems",
+      "candidates": [
+        "ALLEGRO MICROSYSTEMS INC",
+        "Allegro Microsystems",
+        "Allegro Microsystems Inc.",
+        "Allegro Microsystems Corp.",
+        "Allegro Microsystems Corporation",
+        "Allegro Microsystems Ltd.",
+        "Allegro Microsystems Holdings",
+        "Allegro Microsystems Group",
+        "ALLEGRO MICROSYSTEMS CORP"
+      ]
+    },
+    {
+      "ticker": "ESTC",
+      "legal_name": "ELASTIC NV",
+      "base": "elastic",
+      "candidates": [
+        "ELASTIC NV",
+        "Elastic",
+        "Elastic Inc.",
+        "Elastic Inc",
+        "Elastic Corp.",
+        "Elastic Corporation",
+        "Elastic Ltd.",
+        "Elastic Holdings",
+        "Elastic Group",
+        "ELASTIC CORP"
+      ]
+    },
+    {
+      "ticker": "GWRE",
+      "legal_name": "GUIDEWIRE SOFTWARE INC",
+      "base": "guidewire software",
+      "candidates": [
+        "GUIDEWIRE SOFTWARE INC",
+        "Guidewire Software",
+        "Guidewire Software Inc.",
+        "Guidewire Software Corp.",
+        "Guidewire Software Corporation",
+        "Guidewire Software Ltd.",
+        "Guidewire Software Holdings",
+        "Guidewire Software Group",
+        "GUIDEWIRE SOFTWARE CORP"
+      ]
+    },
+    {
+      "ticker": "AXON",
+      "legal_name": "AXON ENTERPRISE INC",
+      "base": "axon enterprise",
+      "candidates": [
+        "AXON ENTERPRISE INC",
+        "Axon Enterprise",
+        "Axon Enterprise Inc.",
+        "Axon Enterprise Corp.",
+        "Axon Enterprise Corporation",
+        "Axon Enterprise Ltd.",
+        "Axon Enterprise Holdings",
+        "Axon Enterprise Group",
+        "AXON ENTERPRISE CORP"
+      ]
+    },
+    {
+      "ticker": "MRK",
+      "legal_name": "MERCK & CO INC",
+      "base": "merck &",
+      "candidates": [
+        "MERCK & CO INC",
+        "Merck &",
+        "Merck & Inc.",
+        "Merck & Inc",
+        "Merck & Corp.",
+        "Merck & Corporation",
+        "Merck & Ltd.",
+        "Merck & Holdings",
+        "Merck & Group",
+        "MERCK & CORP"
+      ]
+    },
+    {
+      "ticker": "VEEV",
+      "legal_name": "VEEVA SYSTEMS INC CLASS A",
+      "base": "veeva systems",
+      "candidates": [
+        "VEEVA SYSTEMS INC CLASS A",
+        "Veeva Systems",
+        "Veeva Systems Inc.",
+        "Veeva Systems Inc",
+        "Veeva Systems Corp.",
+        "Veeva Systems Corporation",
+        "Veeva Systems Ltd.",
+        "Veeva Systems Holdings",
+        "Veeva Systems Group",
+        "VEEVA SYSTEMS CORP"
+      ]
+    },
+    {
+      "ticker": "PATH",
+      "legal_name": "UIPATH INC CLASS A",
+      "base": "uipath",
+      "candidates": [
+        "UIPATH INC CLASS A",
+        "Uipath",
+        "Uipath Inc.",
+        "Uipath Inc",
+        "Uipath Corp.",
+        "Uipath Corporation",
+        "Uipath Ltd.",
+        "Uipath Holdings",
+        "Uipath Group",
+        "UIPATH CORP"
+      ]
+    },
+    {
+      "ticker": "DV",
+      "legal_name": "DOUBLEVERIFY HOLDINGS INC",
+      "base": "doubleverify",
+      "candidates": [
+        "DOUBLEVERIFY HOLDINGS INC",
+        "Doubleverify",
+        "Doubleverify Inc.",
+        "Doubleverify Inc",
+        "Doubleverify Corp.",
+        "Doubleverify Corporation",
+        "Doubleverify Ltd.",
+        "Doubleverify Holdings",
+        "Doubleverify Group",
+        "DOUBLEVERIFY CORP"
+      ]
+    },
+    {
+      "ticker": "NET",
+      "legal_name": "CLOUDFLARE INC CLASS A",
+      "base": "cloudflare",
+      "candidates": [
+        "CLOUDFLARE INC CLASS A",
+        "Cloudflare",
+        "Cloudflare Inc.",
+        "Cloudflare Inc",
+        "Cloudflare Corp.",
+        "Cloudflare Corporation",
+        "Cloudflare Ltd.",
+        "Cloudflare Holdings",
+        "Cloudflare Group",
+        "CLOUDFLARE CORP"
+      ]
+    },
+    {
+      "ticker": "Z",
+      "legal_name": "ZILLOW GROUP INC CLASS C",
+      "base": "zillow",
+      "candidates": [
+        "ZILLOW GROUP INC CLASS C",
+        "Zillow",
+        "Zillow Inc.",
+        "Zillow Inc",
+        "Zillow Corp.",
+        "Zillow Corporation",
+        "Zillow Ltd.",
+        "Zillow Holdings",
+        "Zillow Group",
+        "ZILLOW CORP"
+      ]
+    },
+    {
+      "ticker": "ZG",
+      "legal_name": "ZILLOW GROUP INC CLASS A",
+      "base": "zillow",
+      "candidates": [
+        "ZILLOW GROUP INC CLASS A",
+        "Zillow",
+        "Zillow Inc.",
+        "Zillow Inc",
+        "Zillow Corp.",
+        "Zillow Corporation",
+        "Zillow Ltd.",
+        "Zillow Holdings",
+        "Zillow Group",
+        "ZILLOW CORP"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "legal_name": "ADVANCED MICRO DEVICES INC",
+      "base": "advanced micro devices",
+      "candidates": [
+        "ADVANCED MICRO DEVICES INC",
+        "Advanced Micro Devices",
+        "Advanced Micro Devices Inc.",
+        "Advanced Micro Devices Corp.",
+        "Advanced Micro Devices Corporation",
+        "Advanced Micro Devices Ltd.",
+        "Advanced Micro Devices Holdings",
+        "Advanced Micro Devices Group",
+        "ADVANCED MICRO DEVICES CORP"
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "legal_name": "COINBASE GLOBAL INC CLASS A",
+      "base": "coinbase global",
+      "candidates": [
+        "COINBASE GLOBAL INC CLASS A",
+        "Coinbase Global",
+        "Coinbase Global Inc.",
+        "Coinbase Global Inc",
+        "Coinbase Global Corp.",
+        "Coinbase Global Corporation",
+        "Coinbase Global Ltd.",
+        "Coinbase Global Holdings",
+        "Coinbase Global Group",
+        "COINBASE GLOBAL CORP"
+      ]
+    },
+    {
+      "ticker": "BILL",
+      "legal_name": "BILL HOLDINGS INC",
+      "base": "bill",
+      "candidates": [
+        "BILL HOLDINGS INC",
+        "Bill",
+        "Bill Inc.",
+        "Bill Inc",
+        "Bill Corp.",
+        "Bill Corporation",
+        "Bill Ltd.",
+        "Bill Holdings",
+        "Bill Group",
+        "BILL CORP"
+      ]
+    },
+    {
+      "ticker": "CRUS",
+      "legal_name": "CIRRUS LOGIC INC",
+      "base": "cirrus logic",
+      "candidates": [
+        "CIRRUS LOGIC INC",
+        "Cirrus Logic",
+        "Cirrus Logic Inc.",
+        "Cirrus Logic Corp.",
+        "Cirrus Logic Corporation",
+        "Cirrus Logic Ltd.",
+        "Cirrus Logic Holdings",
+        "Cirrus Logic Group",
+        "CIRRUS LOGIC CORP"
+      ]
+    },
+    {
+      "ticker": "ADSK",
+      "legal_name": "AUTODESK INC",
+      "base": "autodesk",
+      "candidates": [
+        "AUTODESK INC",
+        "Autodesk",
+        "Autodesk Inc.",
+        "Autodesk Corp.",
+        "Autodesk Corporation",
+        "Autodesk Ltd.",
+        "Autodesk Holdings",
+        "Autodesk Group",
+        "AUTODESK CORP"
+      ]
+    },
+    {
+      "ticker": "DT",
+      "legal_name": "DYNATRACE INC",
+      "base": "dynatrace",
+      "candidates": [
+        "DYNATRACE INC",
+        "Dynatrace",
+        "Dynatrace Inc.",
+        "Dynatrace Corp.",
+        "Dynatrace Corporation",
+        "Dynatrace Ltd.",
+        "Dynatrace Holdings",
+        "Dynatrace Group",
+        "DYNATRACE CORP"
+      ]
+    },
+    {
+      "ticker": "OLED",
+      "legal_name": "UNIVERSAL DISPLAY CORP",
+      "base": "universal display",
+      "candidates": [
+        "UNIVERSAL DISPLAY CORP",
+        "Universal Display",
+        "Universal Display Inc.",
+        "Universal Display Inc",
+        "Universal Display Corp.",
+        "Universal Display Corporation",
+        "Universal Display Ltd.",
+        "Universal Display Holdings",
+        "Universal Display Group"
+      ]
+    },
+    {
+      "ticker": "MCHP",
+      "legal_name": "MICROCHIP TECHNOLOGY INC",
+      "base": "microchip technology",
+      "candidates": [
+        "MICROCHIP TECHNOLOGY INC",
+        "Microchip Technology",
+        "Microchip Technology Inc.",
+        "Microchip Technology Corp.",
+        "Microchip Technology Corporation",
+        "Microchip Technology Ltd.",
+        "Microchip Technology Holdings",
+        "Microchip Technology Group",
+        "MICROCHIP TECHNOLOGY CORP"
+      ]
+    },
+    {
+      "ticker": "NOW",
+      "legal_name": "SERVICENOW INC",
+      "base": "servicenow",
+      "candidates": [
+        "SERVICENOW INC",
+        "Servicenow",
+        "Servicenow Inc.",
+        "Servicenow Corp.",
+        "Servicenow Corporation",
+        "Servicenow Ltd.",
+        "Servicenow Holdings",
+        "Servicenow Group",
+        "SERVICENOW CORP"
+      ]
+    },
+    {
+      "ticker": "ILMN",
+      "legal_name": "ILLUMINA INC",
+      "base": "illumina",
+      "candidates": [
+        "ILLUMINA INC",
+        "Illumina",
+        "Illumina Inc.",
+        "Illumina Corp.",
+        "Illumina Corporation",
+        "Illumina Ltd.",
+        "Illumina Holdings",
+        "Illumina Group",
+        "ILLUMINA CORP"
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "legal_name": "OKTA INC CLASS A",
+      "base": "okta",
+      "candidates": [
+        "OKTA INC CLASS A",
+        "Okta",
+        "Okta Inc.",
+        "Okta Inc",
+        "Okta Corp.",
+        "Okta Corporation",
+        "Okta Ltd.",
+        "Okta Holdings",
+        "Okta Group",
+        "OKTA CORP"
+      ]
+    },
+    {
+      "ticker": "CCC",
+      "legal_name": "CCC INTELLIGENT SOLUTIONS HOLDINGS",
+      "base": "ccc intelligent solutions",
+      "candidates": [
+        "CCC INTELLIGENT SOLUTIONS HOLDINGS",
+        "Ccc Intelligent Solutions",
+        "Ccc Intelligent Solutions Inc.",
+        "Ccc Intelligent Solutions Inc",
+        "Ccc Intelligent Solutions Corp.",
+        "Ccc Intelligent Solutions Corporation",
+        "Ccc Intelligent Solutions Ltd.",
+        "Ccc Intelligent Solutions Group",
+        "CCC INTELLIGENT SOLUTIONS CORP"
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "legal_name": "PALO ALTO NETWORKS INC",
+      "base": "palo alto networks",
+      "candidates": [
+        "PALO ALTO NETWORKS INC",
+        "Palo Alto Networks",
+        "Palo Alto Networks Inc.",
+        "Palo Alto Networks Corp.",
+        "Palo Alto Networks Corporation",
+        "Palo Alto Networks Ltd.",
+        "Palo Alto Networks Holdings",
+        "Palo Alto Networks Group",
+        "PALO ALTO NETWORKS CORP"
+      ]
+    },
+    {
+      "ticker": "NCNO",
+      "legal_name": "NCINO INC",
+      "base": "ncino",
+      "candidates": [
+        "NCINO INC",
+        "Ncino",
+        "Ncino Inc.",
+        "Ncino Corp.",
+        "Ncino Corporation",
+        "Ncino Ltd.",
+        "Ncino Holdings",
+        "Ncino Group",
+        "NCINO CORP"
+      ]
+    },
+    {
+      "ticker": "IOT",
+      "legal_name": "SAMSARA INC CLASS A",
+      "base": "samsara",
+      "candidates": [
+        "SAMSARA INC CLASS A",
+        "Samsara",
+        "Samsara Inc.",
+        "Samsara Inc",
+        "Samsara Corp.",
+        "Samsara Corporation",
+        "Samsara Ltd.",
+        "Samsara Holdings",
+        "Samsara Group",
+        "SAMSARA CORP"
+      ]
+    },
+    {
+      "ticker": "SAIL",
+      "legal_name": "SAILPOINT INC",
+      "base": "sailpoint",
+      "candidates": [
+        "SAILPOINT INC",
+        "Sailpoint",
+        "Sailpoint Inc.",
+        "Sailpoint Corp.",
+        "Sailpoint Corporation",
+        "Sailpoint Ltd.",
+        "Sailpoint Holdings",
+        "Sailpoint Group",
+        "SAILPOINT CORP"
+      ]
+    },
+    {
+      "ticker": "DOCU",
+      "legal_name": "DOCUSIGN INC",
+      "base": "docusign",
+      "candidates": [
+        "DOCUSIGN INC",
+        "Docusign",
+        "Docusign Inc.",
+        "Docusign Corp.",
+        "Docusign Corporation",
+        "Docusign Ltd.",
+        "Docusign Holdings",
+        "Docusign Group",
+        "DOCUSIGN CORP"
+      ]
+    },
+    {
+      "ticker": "BMY",
+      "legal_name": "BRISTOL MYERS SQUIBB",
+      "base": "bristol myers squibb",
+      "candidates": [
+        "BRISTOL MYERS SQUIBB",
+        "Bristol Myers Squibb Inc.",
+        "Bristol Myers Squibb Inc",
+        "Bristol Myers Squibb Corp.",
+        "Bristol Myers Squibb Corporation",
+        "Bristol Myers Squibb Ltd.",
+        "Bristol Myers Squibb Holdings",
+        "Bristol Myers Squibb Group",
+        "BRISTOL MYERS SQUIBB CORP"
+      ]
+    },
+    {
+      "ticker": "BSY",
+      "legal_name": "BENTLEY SYSTEMS INC CLASS B",
+      "base": "bentley systems",
+      "candidates": [
+        "BENTLEY SYSTEMS INC CLASS B",
+        "Bentley Systems",
+        "Bentley Systems Inc.",
+        "Bentley Systems Inc",
+        "Bentley Systems Corp.",
+        "Bentley Systems Corporation",
+        "Bentley Systems Ltd.",
+        "Bentley Systems Holdings",
+        "Bentley Systems Group",
+        "BENTLEY SYSTEMS CORP"
+      ]
+    },
+    {
+      "ticker": "LLY",
+      "legal_name": "ELI LILLY",
+      "base": "eli lilly",
+      "candidates": [
+        "ELI LILLY",
+        "Eli Lilly Inc.",
+        "Eli Lilly Inc",
+        "Eli Lilly Corp.",
+        "Eli Lilly Corporation",
+        "Eli Lilly Ltd.",
+        "Eli Lilly Holdings",
+        "Eli Lilly Group",
+        "ELI LILLY CORP"
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "legal_name": "QUALCOMM INC",
+      "base": "qualcomm",
+      "candidates": [
+        "QUALCOMM INC",
+        "Qualcomm",
+        "Qualcomm Inc.",
+        "Qualcomm Corp.",
+        "Qualcomm Corporation",
+        "Qualcomm Ltd.",
+        "Qualcomm Holdings",
+        "Qualcomm Group",
+        "QUALCOMM CORP"
+      ]
+    },
+    {
+      "ticker": "TWLO",
+      "legal_name": "TWILIO INC CLASS A",
+      "base": "twilio",
+      "candidates": [
+        "TWILIO INC CLASS A",
+        "Twilio",
+        "Twilio Inc.",
+        "Twilio Inc",
+        "Twilio Corp.",
+        "Twilio Corporation",
+        "Twilio Ltd.",
+        "Twilio Holdings",
+        "Twilio Group",
+        "TWILIO CORP"
+      ]
+    },
+    {
+      "ticker": "QRVO",
+      "legal_name": "QORVO INC",
+      "base": "qorvo",
+      "candidates": [
+        "QORVO INC",
+        "Qorvo",
+        "Qorvo Inc.",
+        "Qorvo Corp.",
+        "Qorvo Corporation",
+        "Qorvo Ltd.",
+        "Qorvo Holdings",
+        "Qorvo Group",
+        "QORVO CORP"
+      ]
+    },
+    {
+      "ticker": "HOOD",
+      "legal_name": "ROBINHOOD MARKETS INC CLASS A",
+      "base": "robinhood markets",
+      "candidates": [
+        "ROBINHOOD MARKETS INC CLASS A",
+        "Robinhood Markets",
+        "Robinhood Markets Inc.",
+        "Robinhood Markets Inc",
+        "Robinhood Markets Corp.",
+        "Robinhood Markets Corporation",
+        "Robinhood Markets Ltd.",
+        "Robinhood Markets Holdings",
+        "Robinhood Markets Group",
+        "ROBINHOOD MARKETS CORP"
+      ]
+    },
+    {
+      "ticker": "APPF",
+      "legal_name": "APPFOLIO INC CLASS A",
+      "base": "appfolio",
+      "candidates": [
+        "APPFOLIO INC CLASS A",
+        "Appfolio",
+        "Appfolio Inc.",
+        "Appfolio Inc",
+        "Appfolio Corp.",
+        "Appfolio Corporation",
+        "Appfolio Ltd.",
+        "Appfolio Holdings",
+        "Appfolio Group",
+        "APPFOLIO CORP"
+      ]
+    },
+    {
+      "ticker": "AMGN",
+      "legal_name": "AMGEN INC",
+      "base": "amgen",
+      "candidates": [
+        "AMGEN INC",
+        "Amgen",
+        "Amgen Inc.",
+        "Amgen Corp.",
+        "Amgen Corporation",
+        "Amgen Ltd.",
+        "Amgen Holdings",
+        "Amgen Group",
+        "AMGEN CORP"
+      ]
+    },
+    {
+      "ticker": "GILD",
+      "legal_name": "GILEAD SCIENCES INC",
+      "base": "gilead sciences",
+      "candidates": [
+        "GILEAD SCIENCES INC",
+        "Gilead Sciences",
+        "Gilead Sciences Inc.",
+        "Gilead Sciences Corp.",
+        "Gilead Sciences Corporation",
+        "Gilead Sciences Ltd.",
+        "Gilead Sciences Holdings",
+        "Gilead Sciences Group",
+        "GILEAD SCIENCES CORP"
+      ]
+    },
+    {
+      "ticker": "MSTR",
+      "legal_name": "STRATEGY INC CLASS A",
+      "base": "strategy",
+      "candidates": [
+        "STRATEGY INC CLASS A",
+        "Strategy",
+        "Strategy Inc.",
+        "Strategy Inc",
+        "Strategy Corp.",
+        "Strategy Corporation",
+        "Strategy Ltd.",
+        "Strategy Holdings",
+        "Strategy Group",
+        "STRATEGY CORP"
+      ]
+    },
+    {
+      "ticker": "DLB",
+      "legal_name": "DOLBY LABORATORIES INC CLASS A",
+      "base": "dolby laboratories",
+      "candidates": [
+        "DOLBY LABORATORIES INC CLASS A",
+        "Dolby Laboratories",
+        "Dolby Laboratories Inc.",
+        "Dolby Laboratories Inc",
+        "Dolby Laboratories Corp.",
+        "Dolby Laboratories Corporation",
+        "Dolby Laboratories Ltd.",
+        "Dolby Laboratories Holdings",
+        "Dolby Laboratories Group",
+        "DOLBY LABORATORIES CORP"
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "legal_name": "AIRBNB INC CLASS A",
+      "base": "airbnb",
+      "candidates": [
+        "AIRBNB INC CLASS A",
+        "Airbnb",
+        "Airbnb Inc.",
+        "Airbnb Inc",
+        "Airbnb Corp.",
+        "Airbnb Corporation",
+        "Airbnb Ltd.",
+        "Airbnb Holdings",
+        "Airbnb Group",
+        "AIRBNB CORP"
+      ]
+    },
+    {
+      "ticker": "SWKS",
+      "legal_name": "SKYWORKS SOLUTIONS INC",
+      "base": "skyworks solutions",
+      "candidates": [
+        "SKYWORKS SOLUTIONS INC",
+        "Skyworks Solutions",
+        "Skyworks Solutions Inc.",
+        "Skyworks Solutions Corp.",
+        "Skyworks Solutions Corporation",
+        "Skyworks Solutions Ltd.",
+        "Skyworks Solutions Holdings",
+        "Skyworks Solutions Group",
+        "SKYWORKS SOLUTIONS CORP"
+      ]
+    },
+    {
+      "ticker": "RPRX",
+      "legal_name": "ROYALTY PHARMA PLC CLASS A",
+      "base": "royalty pharma",
+      "candidates": [
+        "ROYALTY PHARMA PLC CLASS A",
+        "Royalty Pharma",
+        "Royalty Pharma Inc.",
+        "Royalty Pharma Inc",
+        "Royalty Pharma Corp.",
+        "Royalty Pharma Corporation",
+        "Royalty Pharma Ltd.",
+        "Royalty Pharma Holdings",
+        "Royalty Pharma Group",
+        "ROYALTY PHARMA CORP"
+      ]
+    },
+    {
+      "ticker": "KEYS",
+      "legal_name": "KEYSIGHT TECHNOLOGIES INC",
+      "base": "keysight technologies",
+      "candidates": [
+        "KEYSIGHT TECHNOLOGIES INC",
+        "Keysight Technologies",
+        "Keysight Technologies Inc.",
+        "Keysight Technologies Corp.",
+        "Keysight Technologies Corporation",
+        "Keysight Technologies Ltd.",
+        "Keysight Technologies Holdings",
+        "Keysight Technologies Group",
+        "KEYSIGHT TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "LITE",
+      "legal_name": "LUMENTUM HOLDINGS INC",
+      "base": "lumentum",
+      "candidates": [
+        "LUMENTUM HOLDINGS INC",
+        "Lumentum",
+        "Lumentum Inc.",
+        "Lumentum Inc",
+        "Lumentum Corp.",
+        "Lumentum Corporation",
+        "Lumentum Ltd.",
+        "Lumentum Holdings",
+        "Lumentum Group",
+        "LUMENTUM CORP"
+      ]
+    },
+    {
+      "ticker": "JAZZ",
+      "legal_name": "JAZZ PHARMACEUTICALS PLC",
+      "base": "jazz pharmaceuticals",
+      "candidates": [
+        "JAZZ PHARMACEUTICALS PLC",
+        "Jazz Pharmaceuticals",
+        "Jazz Pharmaceuticals Inc.",
+        "Jazz Pharmaceuticals Inc",
+        "Jazz Pharmaceuticals Corp.",
+        "Jazz Pharmaceuticals Corporation",
+        "Jazz Pharmaceuticals Ltd.",
+        "Jazz Pharmaceuticals Holdings",
+        "Jazz Pharmaceuticals Group",
+        "JAZZ PHARMACEUTICALS CORP"
+      ]
+    },
+    {
+      "ticker": "TTD",
+      "legal_name": "TRADE DESK INC CLASS A",
+      "base": "trade desk",
+      "candidates": [
+        "TRADE DESK INC CLASS A",
+        "Trade Desk",
+        "Trade Desk Inc.",
+        "Trade Desk Inc",
+        "Trade Desk Corp.",
+        "Trade Desk Corporation",
+        "Trade Desk Ltd.",
+        "Trade Desk Holdings",
+        "Trade Desk Group",
+        "TRADE DESK CORP"
+      ]
+    },
+    {
+      "ticker": "ADBE",
+      "legal_name": "ADOBE INC",
+      "base": "adobe",
+      "candidates": [
+        "ADOBE INC",
+        "Adobe",
+        "Adobe Inc.",
+        "Adobe Corp.",
+        "Adobe Corporation",
+        "Adobe Ltd.",
+        "Adobe Holdings",
+        "Adobe Group",
+        "ADOBE CORP"
+      ]
+    },
+    {
+      "ticker": "BIIB",
+      "legal_name": "BIOGEN INC",
+      "base": "biogen",
+      "candidates": [
+        "BIOGEN INC",
+        "Biogen",
+        "Biogen Inc.",
+        "Biogen Corp.",
+        "Biogen Corporation",
+        "Biogen Ltd.",
+        "Biogen Holdings",
+        "Biogen Group",
+        "BIOGEN CORP"
+      ]
+    },
+    {
+      "ticker": "PEGA",
+      "legal_name": "PEGASYSTEMS INC",
+      "base": "pegasystems",
+      "candidates": [
+        "PEGASYSTEMS INC",
+        "Pegasystems",
+        "Pegasystems Inc.",
+        "Pegasystems Corp.",
+        "Pegasystems Corporation",
+        "Pegasystems Ltd.",
+        "Pegasystems Holdings",
+        "Pegasystems Group",
+        "PEGASYSTEMS CORP"
+      ]
+    },
+    {
+      "ticker": "TTWO",
+      "legal_name": "TAKE TWO INTERACTIVE SOFTWARE INC",
+      "base": "take two interactive software",
+      "candidates": [
+        "TAKE TWO INTERACTIVE SOFTWARE INC",
+        "Take Two Interactive Software",
+        "Take Two Interactive Software Inc.",
+        "Take Two Interactive Software Corp.",
+        "Take Two Interactive Software Corporation",
+        "Take Two Interactive Software Ltd.",
+        "Take Two Interactive Software Holdings",
+        "Take Two Interactive Software Group",
+        "TAKE TWO INTERACTIVE SOFTWARE CORP"
+      ]
+    },
+    {
+      "ticker": "CIEN",
+      "legal_name": "CIENA CORP",
+      "base": "ciena",
+      "candidates": [
+        "CIENA CORP",
+        "Ciena",
+        "Ciena Inc.",
+        "Ciena Inc",
+        "Ciena Corp.",
+        "Ciena Corporation",
+        "Ciena Ltd.",
+        "Ciena Holdings",
+        "Ciena Group"
+      ]
+    },
+    {
+      "ticker": "EW",
+      "legal_name": "EDWARDS LIFESCIENCES CORP",
+      "base": "edwards lifesciences",
+      "candidates": [
+        "EDWARDS LIFESCIENCES CORP",
+        "Edwards Lifesciences",
+        "Edwards Lifesciences Inc.",
+        "Edwards Lifesciences Inc",
+        "Edwards Lifesciences Corp.",
+        "Edwards Lifesciences Corporation",
+        "Edwards Lifesciences Ltd.",
+        "Edwards Lifesciences Holdings",
+        "Edwards Lifesciences Group"
+      ]
+    },
+    {
+      "ticker": "TRMB",
+      "legal_name": "TRIMBLE INC",
+      "base": "trimble",
+      "candidates": [
+        "TRIMBLE INC",
+        "Trimble",
+        "Trimble Inc.",
+        "Trimble Corp.",
+        "Trimble Corporation",
+        "Trimble Ltd.",
+        "Trimble Holdings",
+        "Trimble Group",
+        "TRIMBLE CORP"
+      ]
+    },
+    {
+      "ticker": "FFIV",
+      "legal_name": "F5 INC",
+      "base": "f5",
+      "candidates": [
+        "F5 INC",
+        "F5",
+        "F5 Inc.",
+        "F5 Corp.",
+        "F5 Corporation",
+        "F5 Ltd.",
+        "F5 Holdings",
+        "F5 Group",
+        "F5 CORP"
+      ]
+    },
+    {
+      "ticker": "CART",
+      "legal_name": "MAPLEBEAR INC",
+      "base": "maplebear",
+      "candidates": [
+        "MAPLEBEAR INC",
+        "Maplebear",
+        "Maplebear Inc.",
+        "Maplebear Corp.",
+        "Maplebear Corporation",
+        "Maplebear Ltd.",
+        "Maplebear Holdings",
+        "Maplebear Group",
+        "MAPLEBEAR CORP"
+      ]
+    },
+    {
+      "ticker": "ZM",
+      "legal_name": "ZOOM COMMUNICATIONS INC CLASS A",
+      "base": "zoom communications",
+      "candidates": [
+        "ZOOM COMMUNICATIONS INC CLASS A",
+        "Zoom Communications",
+        "Zoom Communications Inc.",
+        "Zoom Communications Inc",
+        "Zoom Communications Corp.",
+        "Zoom Communications Corporation",
+        "Zoom Communications Ltd.",
+        "Zoom Communications Holdings",
+        "Zoom Communications Group",
+        "ZOOM COMMUNICATIONS CORP"
+      ]
+    },
+    {
+      "ticker": "UTHR",
+      "legal_name": "UNITED THERAPEUTICS CORP",
+      "base": "united therapeutics",
+      "candidates": [
+        "UNITED THERAPEUTICS CORP",
+        "United Therapeutics",
+        "United Therapeutics Inc.",
+        "United Therapeutics Inc",
+        "United Therapeutics Corp.",
+        "United Therapeutics Corporation",
+        "United Therapeutics Ltd.",
+        "United Therapeutics Holdings",
+        "United Therapeutics Group"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "legal_name": "BROADCOM INC",
+      "base": "broadcom",
+      "candidates": [
+        "BROADCOM INC",
+        "Broadcom",
+        "Broadcom Inc.",
+        "Broadcom Corp.",
+        "Broadcom Corporation",
+        "Broadcom Ltd.",
+        "Broadcom Holdings",
+        "Broadcom Group",
+        "BROADCOM CORP"
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "legal_name": "ORACLE CORP",
+      "base": "oracle",
+      "candidates": [
+        "ORACLE CORP",
+        "Oracle",
+        "Oracle Inc.",
+        "Oracle Inc",
+        "Oracle Corp.",
+        "Oracle Corporation",
+        "Oracle Ltd.",
+        "Oracle Holdings",
+        "Oracle Group"
+      ]
+    },
+    {
+      "ticker": "GDDY",
+      "legal_name": "GODADDY INC CLASS A",
+      "base": "godaddy",
+      "candidates": [
+        "GODADDY INC CLASS A",
+        "Godaddy",
+        "Godaddy Inc.",
+        "Godaddy Inc",
+        "Godaddy Corp.",
+        "Godaddy Corporation",
+        "Godaddy Ltd.",
+        "Godaddy Holdings",
+        "Godaddy Group",
+        "GODADDY CORP"
+      ]
+    },
+    {
+      "ticker": "TDC",
+      "legal_name": "TERADATA CORP",
+      "base": "teradata",
+      "candidates": [
+        "TERADATA CORP",
+        "Teradata",
+        "Teradata Inc.",
+        "Teradata Inc",
+        "Teradata Corp.",
+        "Teradata Corporation",
+        "Teradata Ltd.",
+        "Teradata Holdings",
+        "Teradata Group"
+      ]
+    },
+    {
+      "ticker": "PTC",
+      "legal_name": "PTC INC",
+      "base": "ptc",
+      "candidates": [
+        "PTC INC",
+        "Ptc",
+        "Ptc Inc.",
+        "Ptc Corp.",
+        "Ptc Corporation",
+        "Ptc Ltd.",
+        "Ptc Holdings",
+        "Ptc Group",
+        "PTC CORP"
+      ]
+    },
+    {
+      "ticker": "PFE",
+      "legal_name": "PFIZER INC",
+      "base": "pfizer",
+      "candidates": [
+        "PFIZER INC",
+        "Pfizer",
+        "Pfizer Inc.",
+        "Pfizer Corp.",
+        "Pfizer Corporation",
+        "Pfizer Ltd.",
+        "Pfizer Holdings",
+        "Pfizer Group",
+        "PFIZER CORP"
+      ]
+    },
+    {
+      "ticker": "CSCO",
+      "legal_name": "CISCO SYSTEMS INC",
+      "base": "cisco systems",
+      "candidates": [
+        "CISCO SYSTEMS INC",
+        "Cisco Systems",
+        "Cisco Systems Inc.",
+        "Cisco Systems Corp.",
+        "Cisco Systems Corporation",
+        "Cisco Systems Ltd.",
+        "Cisco Systems Holdings",
+        "Cisco Systems Group",
+        "CISCO SYSTEMS CORP"
+      ]
+    },
+    {
+      "ticker": "DOCS",
+      "legal_name": "DOXIMITY INC CLASS A",
+      "base": "doximity",
+      "candidates": [
+        "DOXIMITY INC CLASS A",
+        "Doximity",
+        "Doximity Inc.",
+        "Doximity Inc",
+        "Doximity Corp.",
+        "Doximity Corporation",
+        "Doximity Ltd.",
+        "Doximity Holdings",
+        "Doximity Group",
+        "DOXIMITY CORP"
+      ]
+    },
+    {
+      "ticker": "ADI",
+      "legal_name": "ANALOG DEVICES INC",
+      "base": "analog devices",
+      "candidates": [
+        "ANALOG DEVICES INC",
+        "Analog Devices",
+        "Analog Devices Inc.",
+        "Analog Devices Corp.",
+        "Analog Devices Corporation",
+        "Analog Devices Ltd.",
+        "Analog Devices Holdings",
+        "Analog Devices Group",
+        "ANALOG DEVICES CORP"
+      ]
+    },
+    {
+      "ticker": "TER",
+      "legal_name": "TERADYNE INC",
+      "base": "teradyne",
+      "candidates": [
+        "TERADYNE INC",
+        "Teradyne",
+        "Teradyne Inc.",
+        "Teradyne Corp.",
+        "Teradyne Corporation",
+        "Teradyne Ltd.",
+        "Teradyne Holdings",
+        "Teradyne Group",
+        "TERADYNE CORP"
+      ]
+    },
+    {
+      "ticker": "ETSY",
+      "legal_name": "ETSY INC",
+      "base": "etsy",
+      "candidates": [
+        "ETSY INC",
+        "Etsy",
+        "Etsy Inc.",
+        "Etsy Corp.",
+        "Etsy Corporation",
+        "Etsy Ltd.",
+        "Etsy Holdings",
+        "Etsy Group",
+        "ETSY CORP"
+      ]
+    },
+    {
+      "ticker": "JNJ",
+      "legal_name": "JOHNSON & JOHNSON",
+      "base": "johnson & johnson",
+      "candidates": [
+        "JOHNSON & JOHNSON",
+        "Johnson & Johnson Inc.",
+        "Johnson & Johnson Inc",
+        "Johnson & Johnson Corp.",
+        "Johnson & Johnson Corporation",
+        "Johnson & Johnson Ltd.",
+        "Johnson & Johnson Holdings",
+        "Johnson & Johnson Group",
+        "JOHNSON & JOHNSON CORP"
+      ]
+    },
+    {
+      "ticker": "INTU",
+      "legal_name": "INTUIT INC",
+      "base": "intuit",
+      "candidates": [
+        "INTUIT INC",
+        "Intuit",
+        "Intuit Inc.",
+        "Intuit Corp.",
+        "Intuit Corporation",
+        "Intuit Ltd.",
+        "Intuit Holdings",
+        "Intuit Group",
+        "INTUIT CORP"
+      ]
+    },
+    {
+      "ticker": "GRMN",
+      "legal_name": "GARMIN LTD",
+      "base": "garmin",
+      "candidates": [
+        "GARMIN LTD",
+        "Garmin",
+        "Garmin Inc.",
+        "Garmin Inc",
+        "Garmin Corp.",
+        "Garmin Corporation",
+        "Garmin Ltd.",
+        "Garmin Holdings",
+        "Garmin Group",
+        "GARMIN CORP"
+      ]
+    },
+    {
+      "ticker": "ROKU",
+      "legal_name": "ROKU INC CLASS A",
+      "base": "roku",
+      "candidates": [
+        "ROKU INC CLASS A",
+        "Roku",
+        "Roku Inc.",
+        "Roku Inc",
+        "Roku Corp.",
+        "Roku Corporation",
+        "Roku Ltd.",
+        "Roku Holdings",
+        "Roku Group",
+        "ROKU CORP"
+      ]
+    },
+    {
+      "ticker": "NTAP",
+      "legal_name": "NETAPP INC",
+      "base": "netapp",
+      "candidates": [
+        "NETAPP INC",
+        "Netapp",
+        "Netapp Inc.",
+        "Netapp Corp.",
+        "Netapp Corporation",
+        "Netapp Ltd.",
+        "Netapp Holdings",
+        "Netapp Group",
+        "NETAPP CORP"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "legal_name": "SANDISK CORP",
+      "base": "sandisk",
+      "candidates": [
+        "SANDISK CORP",
+        "Sandisk",
+        "Sandisk Inc.",
+        "Sandisk Inc",
+        "Sandisk Corp.",
+        "Sandisk Corporation",
+        "Sandisk Ltd.",
+        "Sandisk Holdings",
+        "Sandisk Group"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "legal_name": "ALPHABET INC CLASS A",
+      "base": "alphabet",
+      "candidates": [
+        "ALPHABET INC CLASS A",
+        "Alphabet",
+        "Alphabet Inc.",
+        "Alphabet Inc",
+        "Alphabet Corp.",
+        "Alphabet Corporation",
+        "Alphabet Ltd.",
+        "Alphabet Holdings",
+        "Alphabet Group",
+        "ALPHABET CORP"
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "legal_name": "ALPHABET INC CLASS C",
+      "base": "alphabet",
+      "candidates": [
+        "ALPHABET INC CLASS C",
+        "Alphabet",
+        "Alphabet Inc.",
+        "Alphabet Inc",
+        "Alphabet Corp.",
+        "Alphabet Corporation",
+        "Alphabet Ltd.",
+        "Alphabet Holdings",
+        "Alphabet Group",
+        "ALPHABET CORP"
+      ]
+    },
+    {
+      "ticker": "FIGR",
+      "legal_name": "FIGURE TECHNOLOGY SOLUTIONS INC CL",
+      "base": "figure technology solutions cl",
+      "candidates": [
+        "FIGURE TECHNOLOGY SOLUTIONS INC CL",
+        "Figure Technology Solutions Cl",
+        "Figure Technology Solutions Cl Inc.",
+        "Figure Technology Solutions Cl Inc",
+        "Figure Technology Solutions Cl Corp.",
+        "Figure Technology Solutions Cl Corporation",
+        "Figure Technology Solutions Cl Ltd.",
+        "Figure Technology Solutions Cl Holdings",
+        "Figure Technology Solutions Cl Group",
+        "FIGURE TECHNOLOGY SOLUTIONS CL CORP"
+      ]
+    },
+    {
+      "ticker": "ABBV",
+      "legal_name": "ABBVIE INC",
+      "base": "abbvie",
+      "candidates": [
+        "ABBVIE INC",
+        "Abbvie",
+        "Abbvie Inc.",
+        "Abbvie Corp.",
+        "Abbvie Corporation",
+        "Abbvie Ltd.",
+        "Abbvie Holdings",
+        "Abbvie Group",
+        "ABBVIE CORP"
+      ]
+    },
+    {
+      "ticker": "EBAY",
+      "legal_name": "EBAY INC",
+      "base": "ebay",
+      "candidates": [
+        "EBAY INC",
+        "Ebay",
+        "Ebay Inc.",
+        "Ebay Corp.",
+        "Ebay Corporation",
+        "Ebay Ltd.",
+        "Ebay Holdings",
+        "Ebay Group",
+        "EBAY CORP"
+      ]
+    },
+    {
+      "ticker": "GTM",
+      "legal_name": "ZOOMINFO TECHNOLOGIES INC",
+      "base": "zoominfo technologies",
+      "candidates": [
+        "ZOOMINFO TECHNOLOGIES INC",
+        "Zoominfo Technologies",
+        "Zoominfo Technologies Inc.",
+        "Zoominfo Technologies Corp.",
+        "Zoominfo Technologies Corporation",
+        "Zoominfo Technologies Ltd.",
+        "Zoominfo Technologies Holdings",
+        "Zoominfo Technologies Group",
+        "ZOOMINFO TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "CRM",
+      "legal_name": "SALESFORCE INC",
+      "base": "salesforce",
+      "candidates": [
+        "SALESFORCE INC",
+        "Salesforce",
+        "Salesforce Inc.",
+        "Salesforce Corp.",
+        "Salesforce Corporation",
+        "Salesforce Ltd.",
+        "Salesforce Holdings",
+        "Salesforce Group",
+        "SALESFORCE CORP"
+      ]
+    },
+    {
+      "ticker": "CGNX",
+      "legal_name": "COGNEX CORP",
+      "base": "cognex",
+      "candidates": [
+        "COGNEX CORP",
+        "Cognex",
+        "Cognex Inc.",
+        "Cognex Inc",
+        "Cognex Corp.",
+        "Cognex Corporation",
+        "Cognex Ltd.",
+        "Cognex Holdings",
+        "Cognex Group"
+      ]
+    },
+    {
+      "ticker": "PAYC",
+      "legal_name": "PAYCOM SOFTWARE INC",
+      "base": "paycom software",
+      "candidates": [
+        "PAYCOM SOFTWARE INC",
+        "Paycom Software",
+        "Paycom Software Inc.",
+        "Paycom Software Corp.",
+        "Paycom Software Corporation",
+        "Paycom Software Ltd.",
+        "Paycom Software Holdings",
+        "Paycom Software Group",
+        "PAYCOM SOFTWARE CORP"
+      ]
+    },
+    {
+      "ticker": "ANET",
+      "legal_name": "ARISTA NETWORKS INC",
+      "base": "arista networks",
+      "candidates": [
+        "ARISTA NETWORKS INC",
+        "Arista Networks",
+        "Arista Networks Inc.",
+        "Arista Networks Corp.",
+        "Arista Networks Corporation",
+        "Arista Networks Ltd.",
+        "Arista Networks Holdings",
+        "Arista Networks Group",
+        "ARISTA NETWORKS CORP"
+      ]
+    },
+    {
+      "ticker": "MPWR",
+      "legal_name": "MONOLITHIC POWER SYSTEMS INC",
+      "base": "monolithic power systems",
+      "candidates": [
+        "MONOLITHIC POWER SYSTEMS INC",
+        "Monolithic Power Systems",
+        "Monolithic Power Systems Inc.",
+        "Monolithic Power Systems Corp.",
+        "Monolithic Power Systems Corporation",
+        "Monolithic Power Systems Ltd.",
+        "Monolithic Power Systems Holdings",
+        "Monolithic Power Systems Group",
+        "MONOLITHIC POWER SYSTEMS CORP"
+      ]
+    },
+    {
+      "ticker": "MANH",
+      "legal_name": "MANHATTAN ASSOCIATES INC",
+      "base": "manhattan associates",
+      "candidates": [
+        "MANHATTAN ASSOCIATES INC",
+        "Manhattan Associates",
+        "Manhattan Associates Inc.",
+        "Manhattan Associates Corp.",
+        "Manhattan Associates Corporation",
+        "Manhattan Associates Ltd.",
+        "Manhattan Associates Holdings",
+        "Manhattan Associates Group",
+        "MANHATTAN ASSOCIATES CORP"
+      ]
+    },
+    {
+      "ticker": "ONTO",
+      "legal_name": "ONTO INNOVATION INC",
+      "base": "onto innovation",
+      "candidates": [
+        "ONTO INNOVATION INC",
+        "Onto Innovation",
+        "Onto Innovation Inc.",
+        "Onto Innovation Corp.",
+        "Onto Innovation Corporation",
+        "Onto Innovation Ltd.",
+        "Onto Innovation Holdings",
+        "Onto Innovation Group",
+        "ONTO INNOVATION CORP"
+      ]
+    },
+    {
+      "ticker": "ISRG",
+      "legal_name": "INTUITIVE SURGICAL INC",
+      "base": "intuitive surgical",
+      "candidates": [
+        "INTUITIVE SURGICAL INC",
+        "Intuitive Surgical",
+        "Intuitive Surgical Inc.",
+        "Intuitive Surgical Corp.",
+        "Intuitive Surgical Corporation",
+        "Intuitive Surgical Ltd.",
+        "Intuitive Surgical Holdings",
+        "Intuitive Surgical Group",
+        "INTUITIVE SURGICAL CORP"
+      ]
+    },
+    {
+      "ticker": "PCTY",
+      "legal_name": "PAYLOCITY HOLDING CORP",
+      "base": "paylocity holding",
+      "candidates": [
+        "PAYLOCITY HOLDING CORP",
+        "Paylocity Holding",
+        "Paylocity Holding Inc.",
+        "Paylocity Holding Inc",
+        "Paylocity Holding Corp.",
+        "Paylocity Holding Corporation",
+        "Paylocity Holding Ltd.",
+        "Paylocity Holding Holdings",
+        "Paylocity Holding Group"
+      ]
+    },
+    {
+      "ticker": "MTCH",
+      "legal_name": "MATCH GROUP INC",
+      "base": "match",
+      "candidates": [
+        "MATCH GROUP INC",
+        "Match",
+        "Match Inc.",
+        "Match Inc",
+        "Match Corp.",
+        "Match Corporation",
+        "Match Ltd.",
+        "Match Holdings",
+        "Match Group",
+        "MATCH CORP"
+      ]
+    },
+    {
+      "ticker": "DXCM",
+      "legal_name": "DEXCOM INC",
+      "base": "dexcom",
+      "candidates": [
+        "DEXCOM INC",
+        "Dexcom",
+        "Dexcom Inc.",
+        "Dexcom Corp.",
+        "Dexcom Corporation",
+        "Dexcom Ltd.",
+        "Dexcom Holdings",
+        "Dexcom Group",
+        "DEXCOM CORP"
+      ]
+    },
+    {
+      "ticker": "ENPH",
+      "legal_name": "ENPHASE ENERGY INC",
+      "base": "enphase energy",
+      "candidates": [
+        "ENPHASE ENERGY INC",
+        "Enphase Energy",
+        "Enphase Energy Inc.",
+        "Enphase Energy Corp.",
+        "Enphase Energy Corporation",
+        "Enphase Energy Ltd.",
+        "Enphase Energy Holdings",
+        "Enphase Energy Group",
+        "ENPHASE ENERGY CORP"
+      ]
+    },
+    {
+      "ticker": "RNG",
+      "legal_name": "RINGCENTRAL INC CLASS A",
+      "base": "ringcentral",
+      "candidates": [
+        "RINGCENTRAL INC CLASS A",
+        "Ringcentral",
+        "Ringcentral Inc.",
+        "Ringcentral Inc",
+        "Ringcentral Corp.",
+        "Ringcentral Corporation",
+        "Ringcentral Ltd.",
+        "Ringcentral Holdings",
+        "Ringcentral Group",
+        "RINGCENTRAL CORP"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "legal_name": "APPLIED MATERIAL INC",
+      "base": "applied material",
+      "candidates": [
+        "APPLIED MATERIAL INC",
+        "Applied Material",
+        "Applied Material Inc.",
+        "Applied Material Corp.",
+        "Applied Material Corporation",
+        "Applied Material Ltd.",
+        "Applied Material Holdings",
+        "Applied Material Group",
+        "APPLIED MATERIAL CORP"
+      ]
+    },
+    {
+      "ticker": "CAI",
+      "legal_name": "CARIS LIFE SCIENCES INC",
+      "base": "caris life sciences",
+      "candidates": [
+        "CARIS LIFE SCIENCES INC",
+        "Caris Life Sciences",
+        "Caris Life Sciences Inc.",
+        "Caris Life Sciences Corp.",
+        "Caris Life Sciences Corporation",
+        "Caris Life Sciences Ltd.",
+        "Caris Life Sciences Holdings",
+        "Caris Life Sciences Group",
+        "CARIS LIFE SCIENCES CORP"
+      ]
+    },
+    {
+      "ticker": "CSGP",
+      "legal_name": "COSTAR GROUP INC",
+      "base": "costar",
+      "candidates": [
+        "COSTAR GROUP INC",
+        "Costar",
+        "Costar Inc.",
+        "Costar Inc",
+        "Costar Corp.",
+        "Costar Corporation",
+        "Costar Ltd.",
+        "Costar Holdings",
+        "Costar Group",
+        "COSTAR CORP"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "legal_name": "PALANTIR TECHNOLOGIES INC CLASS A",
+      "base": "palantir technologies",
+      "candidates": [
+        "PALANTIR TECHNOLOGIES INC CLASS A",
+        "Palantir Technologies",
+        "Palantir Technologies Inc.",
+        "Palantir Technologies Inc",
+        "Palantir Technologies Corp.",
+        "Palantir Technologies Corporation",
+        "Palantir Technologies Ltd.",
+        "Palantir Technologies Holdings",
+        "Palantir Technologies Group",
+        "PALANTIR TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "IBM",
+      "legal_name": "INTERNATIONAL BUSINESS MACHINES CO",
+      "base": "international business machines",
+      "candidates": [
+        "INTERNATIONAL BUSINESS MACHINES CO",
+        "International Business Machines",
+        "International Business Machines Inc.",
+        "International Business Machines Inc",
+        "International Business Machines Corp.",
+        "International Business Machines Corporation",
+        "International Business Machines Ltd.",
+        "International Business Machines Holdings",
+        "International Business Machines Group",
+        "INTERNATIONAL BUSINESS MACHINES CORP"
+      ]
+    },
+    {
+      "ticker": "AKAM",
+      "legal_name": "AKAMAI TECHNOLOGIES INC",
+      "base": "akamai technologies",
+      "candidates": [
+        "AKAMAI TECHNOLOGIES INC",
+        "Akamai Technologies",
+        "Akamai Technologies Inc.",
+        "Akamai Technologies Corp.",
+        "Akamai Technologies Corporation",
+        "Akamai Technologies Ltd.",
+        "Akamai Technologies Holdings",
+        "Akamai Technologies Group",
+        "AKAMAI TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "XYZ",
+      "legal_name": "BLOCK INC CLASS A",
+      "base": "block",
+      "candidates": [
+        "BLOCK INC CLASS A",
+        "Block",
+        "Block Inc.",
+        "Block Inc",
+        "Block Corp.",
+        "Block Corporation",
+        "Block Ltd.",
+        "Block Holdings",
+        "Block Group",
+        "BLOCK CORP"
+      ]
+    },
+    {
+      "ticker": "FTNT",
+      "legal_name": "FORTINET INC",
+      "base": "fortinet",
+      "candidates": [
+        "FORTINET INC",
+        "Fortinet",
+        "Fortinet Inc.",
+        "Fortinet Corp.",
+        "Fortinet Corporation",
+        "Fortinet Ltd.",
+        "Fortinet Holdings",
+        "Fortinet Group",
+        "FORTINET CORP"
+      ]
+    },
+    {
+      "ticker": "TXN",
+      "legal_name": "TEXAS INSTRUMENT INC",
+      "base": "texas instrument",
+      "candidates": [
+        "TEXAS INSTRUMENT INC",
+        "Texas Instrument",
+        "Texas Instrument Inc.",
+        "Texas Instrument Corp.",
+        "Texas Instrument Corporation",
+        "Texas Instrument Ltd.",
+        "Texas Instrument Holdings",
+        "Texas Instrument Group",
+        "TEXAS INSTRUMENT CORP"
+      ]
+    },
+    {
+      "ticker": "IPGP",
+      "legal_name": "IPG PHOTONICS CORP",
+      "base": "ipg photonics",
+      "candidates": [
+        "IPG PHOTONICS CORP",
+        "Ipg Photonics",
+        "Ipg Photonics Inc.",
+        "Ipg Photonics Inc",
+        "Ipg Photonics Corp.",
+        "Ipg Photonics Corporation",
+        "Ipg Photonics Ltd.",
+        "Ipg Photonics Holdings",
+        "Ipg Photonics Group"
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "legal_name": "MICROSOFT CORP",
+      "base": "microsoft",
+      "candidates": [
+        "MICROSOFT CORP",
+        "Microsoft",
+        "Microsoft Inc.",
+        "Microsoft Inc",
+        "Microsoft Corp.",
+        "Microsoft Corporation",
+        "Microsoft Ltd.",
+        "Microsoft Holdings",
+        "Microsoft Group"
+      ]
+    },
+    {
+      "ticker": "BRKR",
+      "legal_name": "BRUKER CORP",
+      "base": "bruker",
+      "candidates": [
+        "BRUKER CORP",
+        "Bruker",
+        "Bruker Inc.",
+        "Bruker Inc",
+        "Bruker Corp.",
+        "Bruker Corporation",
+        "Bruker Ltd.",
+        "Bruker Holdings",
+        "Bruker Group"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "legal_name": "LAM RESEARCH CORP",
+      "base": "lam research",
+      "candidates": [
+        "LAM RESEARCH CORP",
+        "Lam Research",
+        "Lam Research Inc.",
+        "Lam Research Inc",
+        "Lam Research Corp.",
+        "Lam Research Corporation",
+        "Lam Research Ltd.",
+        "Lam Research Holdings",
+        "Lam Research Group"
+      ]
+    },
+    {
+      "ticker": "INSP",
+      "legal_name": "INSPIRE MEDICAL SYSTEMS INC",
+      "base": "inspire medical systems",
+      "candidates": [
+        "INSPIRE MEDICAL SYSTEMS INC",
+        "Inspire Medical Systems",
+        "Inspire Medical Systems Inc.",
+        "Inspire Medical Systems Corp.",
+        "Inspire Medical Systems Corporation",
+        "Inspire Medical Systems Ltd.",
+        "Inspire Medical Systems Holdings",
+        "Inspire Medical Systems Group",
+        "INSPIRE MEDICAL SYSTEMS CORP"
+      ]
+    },
+    {
+      "ticker": "KLAC",
+      "legal_name": "KLA CORP",
+      "base": "kla",
+      "candidates": [
+        "KLA CORP",
+        "Kla",
+        "Kla Inc.",
+        "Kla Inc",
+        "Kla Corp.",
+        "Kla Corporation",
+        "Kla Ltd.",
+        "Kla Holdings",
+        "Kla Group"
+      ]
+    },
+    {
+      "ticker": "PODD",
+      "legal_name": "INSULET CORP",
+      "base": "insulet",
+      "candidates": [
+        "INSULET CORP",
+        "Insulet",
+        "Insulet Inc.",
+        "Insulet Inc",
+        "Insulet Corp.",
+        "Insulet Corporation",
+        "Insulet Ltd.",
+        "Insulet Holdings",
+        "Insulet Group"
+      ]
+    },
+    {
+      "ticker": "ZBRA",
+      "legal_name": "ZEBRA TECHNOLOGIES CORP CLASS A",
+      "base": "zebra technologies",
+      "candidates": [
+        "ZEBRA TECHNOLOGIES CORP CLASS A",
+        "Zebra Technologies",
+        "Zebra Technologies Inc.",
+        "Zebra Technologies Inc",
+        "Zebra Technologies Corp.",
+        "Zebra Technologies Corporation",
+        "Zebra Technologies Ltd.",
+        "Zebra Technologies Holdings",
+        "Zebra Technologies Group",
+        "ZEBRA TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "MP",
+      "legal_name": "MP MATERIALS CORP CLASS A",
+      "base": "mp materials",
+      "candidates": [
+        "MP MATERIALS CORP CLASS A",
+        "Mp Materials",
+        "Mp Materials Inc.",
+        "Mp Materials Inc",
+        "Mp Materials Corp.",
+        "Mp Materials Corporation",
+        "Mp Materials Ltd.",
+        "Mp Materials Holdings",
+        "Mp Materials Group",
+        "MP MATERIALS CORP"
+      ]
+    },
+    {
+      "ticker": "BIO",
+      "legal_name": "BIO RAD LABORATORIES INC CLASS A",
+      "base": "bio rad laboratories",
+      "candidates": [
+        "BIO RAD LABORATORIES INC CLASS A",
+        "Bio Rad Laboratories",
+        "Bio Rad Laboratories Inc.",
+        "Bio Rad Laboratories Inc",
+        "Bio Rad Laboratories Corp.",
+        "Bio Rad Laboratories Corporation",
+        "Bio Rad Laboratories Ltd.",
+        "Bio Rad Laboratories Holdings",
+        "Bio Rad Laboratories Group",
+        "BIO RAD LABORATORIES CORP"
+      ]
+    },
+    {
+      "ticker": "WDC",
+      "legal_name": "WESTERN DIGITAL CORP",
+      "base": "western digital",
+      "candidates": [
+        "WESTERN DIGITAL CORP",
+        "Western Digital",
+        "Western Digital Inc.",
+        "Western Digital Inc",
+        "Western Digital Corp.",
+        "Western Digital Corporation",
+        "Western Digital Ltd.",
+        "Western Digital Holdings",
+        "Western Digital Group"
+      ]
+    },
+    {
+      "ticker": "DASH",
+      "legal_name": "DOORDASH INC CLASS A",
+      "base": "doordash",
+      "candidates": [
+        "DOORDASH INC CLASS A",
+        "Doordash",
+        "Doordash Inc.",
+        "Doordash Inc",
+        "Doordash Corp.",
+        "Doordash Corporation",
+        "Doordash Ltd.",
+        "Doordash Holdings",
+        "Doordash Group",
+        "DOORDASH CORP"
+      ]
+    },
+    {
+      "ticker": "ENTG",
+      "legal_name": "ENTEGRIS INC",
+      "base": "entegris",
+      "candidates": [
+        "ENTEGRIS INC",
+        "Entegris",
+        "Entegris Inc.",
+        "Entegris Corp.",
+        "Entegris Corporation",
+        "Entegris Ltd.",
+        "Entegris Holdings",
+        "Entegris Group",
+        "ENTEGRIS CORP"
+      ]
+    },
+    {
+      "ticker": "BSX",
+      "legal_name": "BOSTON SCIENTIFIC CORP",
+      "base": "boston scientific",
+      "candidates": [
+        "BOSTON SCIENTIFIC CORP",
+        "Boston Scientific",
+        "Boston Scientific Inc.",
+        "Boston Scientific Inc",
+        "Boston Scientific Corp.",
+        "Boston Scientific Corporation",
+        "Boston Scientific Ltd.",
+        "Boston Scientific Holdings",
+        "Boston Scientific Group"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "legal_name": "MICRON TECHNOLOGY INC",
+      "base": "micron technology",
+      "candidates": [
+        "MICRON TECHNOLOGY INC",
+        "Micron Technology",
+        "Micron Technology Inc.",
+        "Micron Technology Corp.",
+        "Micron Technology Corporation",
+        "Micron Technology Ltd.",
+        "Micron Technology Holdings",
+        "Micron Technology Group",
+        "MICRON TECHNOLOGY CORP"
+      ]
+    },
+    {
+      "ticker": "COHR",
+      "legal_name": "COHERENT CORP",
+      "base": "coherent",
+      "candidates": [
+        "COHERENT CORP",
+        "Coherent",
+        "Coherent Inc.",
+        "Coherent Inc",
+        "Coherent Corp.",
+        "Coherent Corporation",
+        "Coherent Ltd.",
+        "Coherent Holdings",
+        "Coherent Group"
+      ]
+    },
+    {
+      "ticker": "CERT",
+      "legal_name": "CERTARA INC",
+      "base": "certara",
+      "candidates": [
+        "CERTARA INC",
+        "Certara",
+        "Certara Inc.",
+        "Certara Corp.",
+        "Certara Corporation",
+        "Certara Ltd.",
+        "Certara Holdings",
+        "Certara Group",
+        "CERTARA CORP"
+      ]
+    },
+    {
+      "ticker": "ON",
+      "legal_name": "ON SEMICONDUCTOR CORP",
+      "base": "on semiconductor",
+      "candidates": [
+        "ON SEMICONDUCTOR CORP",
+        "On Semiconductor",
+        "On Semiconductor Inc.",
+        "On Semiconductor Inc",
+        "On Semiconductor Corp.",
+        "On Semiconductor Corporation",
+        "On Semiconductor Ltd.",
+        "On Semiconductor Holdings",
+        "On Semiconductor Group"
+      ]
+    },
+    {
+      "ticker": "FICO",
+      "legal_name": "FAIR ISAAC CORP",
+      "base": "fair isaac",
+      "candidates": [
+        "FAIR ISAAC CORP",
+        "Fair Isaac",
+        "Fair Isaac Inc.",
+        "Fair Isaac Inc",
+        "Fair Isaac Corp.",
+        "Fair Isaac Corporation",
+        "Fair Isaac Ltd.",
+        "Fair Isaac Holdings",
+        "Fair Isaac Group"
+      ]
+    },
+    {
+      "ticker": "NYT",
+      "legal_name": "NEW YORK TIMES CLASS A",
+      "base": "new york times",
+      "candidates": [
+        "NEW YORK TIMES CLASS A",
+        "New York Times",
+        "New York Times Inc.",
+        "New York Times Inc",
+        "New York Times Corp.",
+        "New York Times Corporation",
+        "New York Times Ltd.",
+        "New York Times Holdings",
+        "New York Times Group",
+        "NEW YORK TIMES CORP"
+      ]
+    },
+    {
+      "ticker": "PYPL",
+      "legal_name": "PAYPAL HOLDINGS INC",
+      "base": "paypal",
+      "candidates": [
+        "PAYPAL HOLDINGS INC",
+        "Paypal",
+        "Paypal Inc.",
+        "Paypal Inc",
+        "Paypal Corp.",
+        "Paypal Corporation",
+        "Paypal Ltd.",
+        "Paypal Holdings",
+        "Paypal Group",
+        "PAYPAL CORP"
+      ]
+    },
+    {
+      "ticker": "ALGN",
+      "legal_name": "ALIGN TECHNOLOGY INC",
+      "base": "align technology",
+      "candidates": [
+        "ALIGN TECHNOLOGY INC",
+        "Align Technology",
+        "Align Technology Inc.",
+        "Align Technology Corp.",
+        "Align Technology Corporation",
+        "Align Technology Ltd.",
+        "Align Technology Holdings",
+        "Align Technology Group",
+        "ALIGN TECHNOLOGY CORP"
+      ]
+    },
+    {
+      "ticker": "QGEN",
+      "legal_name": "QIAGEN NV",
+      "base": "qiagen",
+      "candidates": [
+        "QIAGEN NV",
+        "Qiagen",
+        "Qiagen Inc.",
+        "Qiagen Inc",
+        "Qiagen Corp.",
+        "Qiagen Corporation",
+        "Qiagen Ltd.",
+        "Qiagen Holdings",
+        "Qiagen Group",
+        "QIAGEN CORP"
+      ]
+    },
+    {
+      "ticker": "SOLV",
+      "legal_name": "SOLVENTUM CORP",
+      "base": "solventum",
+      "candidates": [
+        "SOLVENTUM CORP",
+        "Solventum",
+        "Solventum Inc.",
+        "Solventum Inc",
+        "Solventum Corp.",
+        "Solventum Corporation",
+        "Solventum Ltd.",
+        "Solventum Holdings",
+        "Solventum Group"
+      ]
+    },
+    {
+      "ticker": "TYL",
+      "legal_name": "TYLER TECHNOLOGIES INC",
+      "base": "tyler technologies",
+      "candidates": [
+        "TYLER TECHNOLOGIES INC",
+        "Tyler Technologies",
+        "Tyler Technologies Inc.",
+        "Tyler Technologies Corp.",
+        "Tyler Technologies Corporation",
+        "Tyler Technologies Ltd.",
+        "Tyler Technologies Holdings",
+        "Tyler Technologies Group",
+        "TYLER TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "EXPE",
+      "legal_name": "EXPEDIA GROUP INC",
+      "base": "expedia",
+      "candidates": [
+        "EXPEDIA GROUP INC",
+        "Expedia",
+        "Expedia Inc.",
+        "Expedia Inc",
+        "Expedia Corp.",
+        "Expedia Corporation",
+        "Expedia Ltd.",
+        "Expedia Holdings",
+        "Expedia Group",
+        "EXPEDIA CORP"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "legal_name": "NVIDIA CORP",
+      "base": "nvidia",
+      "candidates": [
+        "NVIDIA CORP",
+        "Nvidia",
+        "Nvidia Inc.",
+        "Nvidia Inc",
+        "Nvidia Corp.",
+        "Nvidia Corporation",
+        "Nvidia Ltd.",
+        "Nvidia Holdings",
+        "Nvidia Group"
+      ]
+    },
+    {
+      "ticker": "CTVA",
+      "legal_name": "CORTEVA INC",
+      "base": "corteva",
+      "candidates": [
+        "CORTEVA INC",
+        "Corteva",
+        "Corteva Inc.",
+        "Corteva Corp.",
+        "Corteva Corporation",
+        "Corteva Ltd.",
+        "Corteva Holdings",
+        "Corteva Group",
+        "CORTEVA CORP"
+      ]
+    },
+    {
+      "ticker": "GEN",
+      "legal_name": "GEN DIGITAL INC",
+      "base": "gen digital",
+      "candidates": [
+        "GEN DIGITAL INC",
+        "Gen Digital",
+        "Gen Digital Inc.",
+        "Gen Digital Corp.",
+        "Gen Digital Corporation",
+        "Gen Digital Ltd.",
+        "Gen Digital Holdings",
+        "Gen Digital Group",
+        "GEN DIGITAL CORP"
+      ]
+    },
+    {
+      "ticker": "MSI",
+      "legal_name": "MOTOROLA SOLUTIONS INC",
+      "base": "motorola solutions",
+      "candidates": [
+        "MOTOROLA SOLUTIONS INC",
+        "Motorola Solutions",
+        "Motorola Solutions Inc.",
+        "Motorola Solutions Corp.",
+        "Motorola Solutions Corporation",
+        "Motorola Solutions Ltd.",
+        "Motorola Solutions Holdings",
+        "Motorola Solutions Group",
+        "MOTOROLA SOLUTIONS CORP"
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "legal_name": "APPLE INC",
+      "base": "apple",
+      "candidates": [
+        "APPLE INC",
+        "Apple",
+        "Apple Inc.",
+        "Apple Corp.",
+        "Apple Corporation",
+        "Apple Ltd.",
+        "Apple Holdings",
+        "Apple Group",
+        "APPLE CORP"
+      ]
+    },
+    {
+      "ticker": "MASI",
+      "legal_name": "MASIMO CORP",
+      "base": "masimo",
+      "candidates": [
+        "MASIMO CORP",
+        "Masimo",
+        "Masimo Inc.",
+        "Masimo Inc",
+        "Masimo Corp.",
+        "Masimo Corporation",
+        "Masimo Ltd.",
+        "Masimo Holdings",
+        "Masimo Group"
+      ]
+    },
+    {
+      "ticker": "HAS",
+      "legal_name": "HASBRO INC",
+      "base": "hasbro",
+      "candidates": [
+        "HASBRO INC",
+        "Hasbro",
+        "Hasbro Inc.",
+        "Hasbro Corp.",
+        "Hasbro Corporation",
+        "Hasbro Ltd.",
+        "Hasbro Holdings",
+        "Hasbro Group",
+        "HASBRO CORP"
+      ]
+    },
+    {
+      "ticker": "IAC",
+      "legal_name": "IAC INC",
+      "base": "iac",
+      "candidates": [
+        "IAC INC",
+        "Iac",
+        "Iac Inc.",
+        "Iac Corp.",
+        "Iac Corporation",
+        "Iac Ltd.",
+        "Iac Holdings",
+        "Iac Group",
+        "IAC CORP"
+      ]
+    },
+    {
+      "ticker": "TECH",
+      "legal_name": "BIO TECHNE CORP",
+      "base": "bio techne",
+      "candidates": [
+        "BIO TECHNE CORP",
+        "Bio Techne",
+        "Bio Techne Inc.",
+        "Bio Techne Inc",
+        "Bio Techne Corp.",
+        "Bio Techne Corporation",
+        "Bio Techne Ltd.",
+        "Bio Techne Holdings",
+        "Bio Techne Group"
+      ]
+    },
+    {
+      "ticker": "MDT",
+      "legal_name": "MEDTRONIC PLC",
+      "base": "medtronic",
+      "candidates": [
+        "MEDTRONIC PLC",
+        "Medtronic",
+        "Medtronic Inc.",
+        "Medtronic Inc",
+        "Medtronic Corp.",
+        "Medtronic Corporation",
+        "Medtronic Ltd.",
+        "Medtronic Holdings",
+        "Medtronic Group",
+        "MEDTRONIC CORP"
+      ]
+    },
+    {
+      "ticker": "ROK",
+      "legal_name": "ROCKWELL AUTOMATION INC",
+      "base": "rockwell automation",
+      "candidates": [
+        "ROCKWELL AUTOMATION INC",
+        "Rockwell Automation",
+        "Rockwell Automation Inc.",
+        "Rockwell Automation Corp.",
+        "Rockwell Automation Corporation",
+        "Rockwell Automation Ltd.",
+        "Rockwell Automation Holdings",
+        "Rockwell Automation Group",
+        "ROCKWELL AUTOMATION CORP"
+      ]
+    },
+    {
+      "ticker": "SPOT",
+      "legal_name": "SPOTIFY TECHNOLOGY SA",
+      "base": "spotify technology",
+      "candidates": [
+        "SPOTIFY TECHNOLOGY SA",
+        "Spotify Technology",
+        "Spotify Technology Inc.",
+        "Spotify Technology Inc",
+        "Spotify Technology Corp.",
+        "Spotify Technology Corporation",
+        "Spotify Technology Ltd.",
+        "Spotify Technology Holdings",
+        "Spotify Technology Group",
+        "SPOTIFY TECHNOLOGY CORP"
+      ]
+    },
+    {
+      "ticker": "SSNC",
+      "legal_name": "SS AND C TECHNOLOGIES HOLDINGS INC",
+      "base": "ss and c technologies",
+      "candidates": [
+        "SS AND C TECHNOLOGIES HOLDINGS INC",
+        "Ss And C Technologies",
+        "Ss And C Technologies Inc.",
+        "Ss And C Technologies Inc",
+        "Ss And C Technologies Corp.",
+        "Ss And C Technologies Corporation",
+        "Ss And C Technologies Ltd.",
+        "Ss And C Technologies Holdings",
+        "Ss And C Technologies Group",
+        "SS AND C TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "GNTX",
+      "legal_name": "GENTEX CORP",
+      "base": "gentex",
+      "candidates": [
+        "GENTEX CORP",
+        "Gentex",
+        "Gentex Inc.",
+        "Gentex Inc",
+        "Gentex Corp.",
+        "Gentex Corporation",
+        "Gentex Ltd.",
+        "Gentex Holdings",
+        "Gentex Group"
+      ]
+    },
+    {
+      "ticker": "RAL",
+      "legal_name": "RALLIANT CORP",
+      "base": "ralliant",
+      "candidates": [
+        "RALLIANT CORP",
+        "Ralliant",
+        "Ralliant Inc.",
+        "Ralliant Inc",
+        "Ralliant Corp.",
+        "Ralliant Corporation",
+        "Ralliant Ltd.",
+        "Ralliant Holdings",
+        "Ralliant Group"
+      ]
+    },
+    {
+      "ticker": "ELAN",
+      "legal_name": "ELANCO ANIMAL HEALTH INC",
+      "base": "elanco animal health",
+      "candidates": [
+        "ELANCO ANIMAL HEALTH INC",
+        "Elanco Animal Health",
+        "Elanco Animal Health Inc.",
+        "Elanco Animal Health Corp.",
+        "Elanco Animal Health Corporation",
+        "Elanco Animal Health Ltd.",
+        "Elanco Animal Health Holdings",
+        "Elanco Animal Health Group",
+        "ELANCO ANIMAL HEALTH CORP"
+      ]
+    },
+    {
+      "ticker": "FMC",
+      "legal_name": "FMC CORP",
+      "base": "fmc",
+      "candidates": [
+        "FMC CORP",
+        "Fmc",
+        "Fmc Inc.",
+        "Fmc Inc",
+        "Fmc Corp.",
+        "Fmc Corporation",
+        "Fmc Ltd.",
+        "Fmc Holdings",
+        "Fmc Group"
+      ]
+    },
+    {
+      "ticker": "GFS",
+      "legal_name": "GLOBALFOUNDRIES INC",
+      "base": "globalfoundries",
+      "candidates": [
+        "GLOBALFOUNDRIES INC",
+        "Globalfoundries",
+        "Globalfoundries Inc.",
+        "Globalfoundries Corp.",
+        "Globalfoundries Corporation",
+        "Globalfoundries Ltd.",
+        "Globalfoundries Holdings",
+        "Globalfoundries Group",
+        "GLOBALFOUNDRIES CORP"
+      ]
+    },
+    {
+      "ticker": "MKSI",
+      "legal_name": "MKS",
+      "base": "mks",
+      "candidates": [
+        "MKS",
+        "Mks Inc.",
+        "Mks Inc",
+        "Mks Corp.",
+        "Mks Corporation",
+        "Mks Ltd.",
+        "Mks Holdings",
+        "Mks Group",
+        "MKS CORP"
+      ]
+    },
+    {
+      "ticker": "DKNG",
+      "legal_name": "DRAFTKINGS INC CLASS A",
+      "base": "draftkings",
+      "candidates": [
+        "DRAFTKINGS INC CLASS A",
+        "Draftkings",
+        "Draftkings Inc.",
+        "Draftkings Inc",
+        "Draftkings Corp.",
+        "Draftkings Corporation",
+        "Draftkings Ltd.",
+        "Draftkings Holdings",
+        "Draftkings Group",
+        "DRAFTKINGS CORP"
+      ]
+    },
+    {
+      "ticker": "RVTY",
+      "legal_name": "REVVITY INC",
+      "base": "revvity",
+      "candidates": [
+        "REVVITY INC",
+        "Revvity",
+        "Revvity Inc.",
+        "Revvity Corp.",
+        "Revvity Corporation",
+        "Revvity Ltd.",
+        "Revvity Holdings",
+        "Revvity Group",
+        "REVVITY CORP"
+      ]
+    },
+    {
+      "ticker": "DOX",
+      "legal_name": "AMDOCS LTD",
+      "base": "amdocs",
+      "candidates": [
+        "AMDOCS LTD",
+        "Amdocs",
+        "Amdocs Inc.",
+        "Amdocs Inc",
+        "Amdocs Corp.",
+        "Amdocs Corporation",
+        "Amdocs Ltd.",
+        "Amdocs Holdings",
+        "Amdocs Group",
+        "AMDOCS CORP"
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "legal_name": "NETFLIX INC",
+      "base": "netflix",
+      "candidates": [
+        "NETFLIX INC",
+        "Netflix",
+        "Netflix Inc.",
+        "Netflix Corp.",
+        "Netflix Corporation",
+        "Netflix Ltd.",
+        "Netflix Holdings",
+        "Netflix Group",
+        "NETFLIX CORP"
+      ]
+    },
+    {
+      "ticker": "Q",
+      "legal_name": "QNITY ELECTRONICS INC",
+      "base": "qnity electronics",
+      "candidates": [
+        "QNITY ELECTRONICS INC",
+        "Qnity Electronics",
+        "Qnity Electronics Inc.",
+        "Qnity Electronics Corp.",
+        "Qnity Electronics Corporation",
+        "Qnity Electronics Ltd.",
+        "Qnity Electronics Holdings",
+        "Qnity Electronics Group",
+        "QNITY ELECTRONICS CORP"
+      ]
+    },
+    {
+      "ticker": "ZTS",
+      "legal_name": "ZOETIS INC CLASS A",
+      "base": "zoetis",
+      "candidates": [
+        "ZOETIS INC CLASS A",
+        "Zoetis",
+        "Zoetis Inc.",
+        "Zoetis Inc",
+        "Zoetis Corp.",
+        "Zoetis Corporation",
+        "Zoetis Ltd.",
+        "Zoetis Holdings",
+        "Zoetis Group",
+        "ZOETIS CORP"
+      ]
+    },
+    {
+      "ticker": "HPE",
+      "legal_name": "HEWLETT PACKARD ENTERPRISE",
+      "base": "hewlett packard enterprise",
+      "candidates": [
+        "HEWLETT PACKARD ENTERPRISE",
+        "Hewlett Packard Enterprise Inc.",
+        "Hewlett Packard Enterprise Inc",
+        "Hewlett Packard Enterprise Corp.",
+        "Hewlett Packard Enterprise Corporation",
+        "Hewlett Packard Enterprise Ltd.",
+        "Hewlett Packard Enterprise Holdings",
+        "Hewlett Packard Enterprise Group",
+        "HEWLETT PACKARD ENTERPRISE CORP"
+      ]
+    },
+    {
+      "ticker": "RGEN",
+      "legal_name": "REPLIGEN CORP",
+      "base": "repligen",
+      "candidates": [
+        "REPLIGEN CORP",
+        "Repligen",
+        "Repligen Inc.",
+        "Repligen Inc",
+        "Repligen Corp.",
+        "Repligen Corporation",
+        "Repligen Ltd.",
+        "Repligen Holdings",
+        "Repligen Group"
+      ]
+    },
+    {
+      "ticker": "TFX",
+      "legal_name": "TELEFLEX INC",
+      "base": "teleflex",
+      "candidates": [
+        "TELEFLEX INC",
+        "Teleflex",
+        "Teleflex Inc.",
+        "Teleflex Corp.",
+        "Teleflex Corporation",
+        "Teleflex Ltd.",
+        "Teleflex Holdings",
+        "Teleflex Group",
+        "TELEFLEX CORP"
+      ]
+    },
+    {
+      "ticker": "LYFT",
+      "legal_name": "LYFT INC CLASS A",
+      "base": "lyft",
+      "candidates": [
+        "LYFT INC CLASS A",
+        "Lyft",
+        "Lyft Inc.",
+        "Lyft Inc",
+        "Lyft Corp.",
+        "Lyft Corporation",
+        "Lyft Ltd.",
+        "Lyft Holdings",
+        "Lyft Group",
+        "LYFT CORP"
+      ]
+    },
+    {
+      "ticker": "GLW",
+      "legal_name": "CORNING INC",
+      "base": "corning",
+      "candidates": [
+        "CORNING INC",
+        "Corning",
+        "Corning Inc.",
+        "Corning Corp.",
+        "Corning Corporation",
+        "Corning Ltd.",
+        "Corning Holdings",
+        "Corning Group",
+        "CORNING CORP"
+      ]
+    },
+    {
+      "ticker": "JKHY",
+      "legal_name": "JACK HENRY AND ASSOCIATES INC",
+      "base": "jack henry and associates",
+      "candidates": [
+        "JACK HENRY AND ASSOCIATES INC",
+        "Jack Henry And Associates",
+        "Jack Henry And Associates Inc.",
+        "Jack Henry And Associates Corp.",
+        "Jack Henry And Associates Corporation",
+        "Jack Henry And Associates Ltd.",
+        "Jack Henry And Associates Holdings",
+        "Jack Henry And Associates Group",
+        "JACK HENRY AND ASSOCIATES CORP"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "legal_name": "TESLA INC",
+      "base": "tesla",
+      "candidates": [
+        "TESLA INC",
+        "Tesla",
+        "Tesla Inc.",
+        "Tesla Corp.",
+        "Tesla Corporation",
+        "Tesla Ltd.",
+        "Tesla Holdings",
+        "Tesla Group",
+        "TESLA CORP"
+      ]
+    },
+    {
+      "ticker": "VTRS",
+      "legal_name": "VIATRIS INC",
+      "base": "viatris",
+      "candidates": [
+        "VIATRIS INC",
+        "Viatris",
+        "Viatris Inc.",
+        "Viatris Corp.",
+        "Viatris Corporation",
+        "Viatris Ltd.",
+        "Viatris Holdings",
+        "Viatris Group",
+        "VIATRIS CORP"
+      ]
+    },
+    {
+      "ticker": "ABT",
+      "legal_name": "ABBOTT LABORATORIES",
+      "base": "abbott laboratories",
+      "candidates": [
+        "ABBOTT LABORATORIES",
+        "Abbott Laboratories Inc.",
+        "Abbott Laboratories Inc",
+        "Abbott Laboratories Corp.",
+        "Abbott Laboratories Corporation",
+        "Abbott Laboratories Ltd.",
+        "Abbott Laboratories Holdings",
+        "Abbott Laboratories Group",
+        "ABBOTT LABORATORIES CORP"
+      ]
+    },
+    {
+      "ticker": "UI",
+      "legal_name": "UBIQUITI INC",
+      "base": "ubiquiti",
+      "candidates": [
+        "UBIQUITI INC",
+        "Ubiquiti",
+        "Ubiquiti Inc.",
+        "Ubiquiti Corp.",
+        "Ubiquiti Corporation",
+        "Ubiquiti Ltd.",
+        "Ubiquiti Holdings",
+        "Ubiquiti Group",
+        "UBIQUITI CORP"
+      ]
+    },
+    {
+      "ticker": "A",
+      "legal_name": "AGILENT TECHNOLOGIES INC",
+      "base": "agilent technologies",
+      "candidates": [
+        "AGILENT TECHNOLOGIES INC",
+        "Agilent Technologies",
+        "Agilent Technologies Inc.",
+        "Agilent Technologies Corp.",
+        "Agilent Technologies Corporation",
+        "Agilent Technologies Ltd.",
+        "Agilent Technologies Holdings",
+        "Agilent Technologies Group",
+        "AGILENT TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "UBER",
+      "legal_name": "UBER TECHNOLOGIES INC",
+      "base": "uber technologies",
+      "candidates": [
+        "UBER TECHNOLOGIES INC",
+        "Uber Technologies",
+        "Uber Technologies Inc.",
+        "Uber Technologies Corp.",
+        "Uber Technologies Corporation",
+        "Uber Technologies Ltd.",
+        "Uber Technologies Holdings",
+        "Uber Technologies Group",
+        "UBER TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "DHR",
+      "legal_name": "DANAHER CORP",
+      "base": "danaher",
+      "candidates": [
+        "DANAHER CORP",
+        "Danaher",
+        "Danaher Inc.",
+        "Danaher Inc",
+        "Danaher Corp.",
+        "Danaher Corporation",
+        "Danaher Ltd.",
+        "Danaher Holdings",
+        "Danaher Group"
+      ]
+    },
+    {
+      "ticker": "SYK",
+      "legal_name": "STRYKER CORP",
+      "base": "stryker",
+      "candidates": [
+        "STRYKER CORP",
+        "Stryker",
+        "Stryker Inc.",
+        "Stryker Inc",
+        "Stryker Corp.",
+        "Stryker Corporation",
+        "Stryker Ltd.",
+        "Stryker Holdings",
+        "Stryker Group"
+      ]
+    },
+    {
+      "ticker": "RMD",
+      "legal_name": "RESMED INC",
+      "base": "resmed",
+      "candidates": [
+        "RESMED INC",
+        "Resmed",
+        "Resmed Inc.",
+        "Resmed Corp.",
+        "Resmed Corporation",
+        "Resmed Ltd.",
+        "Resmed Holdings",
+        "Resmed Group",
+        "RESMED CORP"
+      ]
+    },
+    {
+      "ticker": "PEN",
+      "legal_name": "PENUMBRA INC",
+      "base": "penumbra",
+      "candidates": [
+        "PENUMBRA INC",
+        "Penumbra",
+        "Penumbra Inc.",
+        "Penumbra Corp.",
+        "Penumbra Corporation",
+        "Penumbra Ltd.",
+        "Penumbra Holdings",
+        "Penumbra Group",
+        "PENUMBRA CORP"
+      ]
+    },
+    {
+      "ticker": "IFF",
+      "legal_name": "INTERNATIONAL FLAVORS & FRAGRANCES",
+      "base": "international flavors & fragrances",
+      "candidates": [
+        "INTERNATIONAL FLAVORS & FRAGRANCES",
+        "International Flavors & Fragrances Inc.",
+        "International Flavors & Fragrances Inc",
+        "International Flavors & Fragrances Corp.",
+        "International Flavors & Fragrances Corporation",
+        "International Flavors & Fragrances Ltd.",
+        "International Flavors & Fragrances Holdings",
+        "International Flavors & Fragrances Group",
+        "INTERNATIONAL FLAVORS & FRAGRANCES CORP"
+      ]
+    },
+    {
+      "ticker": "VRSN",
+      "legal_name": "VERISIGN INC",
+      "base": "verisign",
+      "candidates": [
+        "VERISIGN INC",
+        "Verisign",
+        "Verisign Inc.",
+        "Verisign Corp.",
+        "Verisign Corporation",
+        "Verisign Ltd.",
+        "Verisign Holdings",
+        "Verisign Group",
+        "VERISIGN CORP"
+      ]
+    },
+    {
+      "ticker": "FTV",
+      "legal_name": "FORTIVE CORP",
+      "base": "fortive",
+      "candidates": [
+        "FORTIVE CORP",
+        "Fortive",
+        "Fortive Inc.",
+        "Fortive Inc",
+        "Fortive Corp.",
+        "Fortive Corporation",
+        "Fortive Ltd.",
+        "Fortive Holdings",
+        "Fortive Group"
+      ]
+    },
+    {
+      "ticker": "WAT",
+      "legal_name": "WATERS CORP",
+      "base": "waters",
+      "candidates": [
+        "WATERS CORP",
+        "Waters",
+        "Waters Inc.",
+        "Waters Inc",
+        "Waters Corp.",
+        "Waters Corporation",
+        "Waters Ltd.",
+        "Waters Holdings",
+        "Waters Group"
+      ]
+    },
+    {
+      "ticker": "GEHC",
+      "legal_name": "GE HEALTHCARE TECHNOLOGIES INC",
+      "base": "ge healthcare technologies",
+      "candidates": [
+        "GE HEALTHCARE TECHNOLOGIES INC",
+        "Ge Healthcare Technologies",
+        "Ge Healthcare Technologies Inc.",
+        "Ge Healthcare Technologies Corp.",
+        "Ge Healthcare Technologies Corporation",
+        "Ge Healthcare Technologies Ltd.",
+        "Ge Healthcare Technologies Holdings",
+        "Ge Healthcare Technologies Group",
+        "GE HEALTHCARE TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "TOST",
+      "legal_name": "TOAST INC CLASS A",
+      "base": "toast",
+      "candidates": [
+        "TOAST INC CLASS A",
+        "Toast",
+        "Toast Inc.",
+        "Toast Inc",
+        "Toast Corp.",
+        "Toast Corporation",
+        "Toast Ltd.",
+        "Toast Holdings",
+        "Toast Group",
+        "TOAST CORP"
+      ]
+    },
+    {
+      "ticker": "FLUT",
+      "legal_name": "FLUTTER ENTERTAINMENT PLC",
+      "base": "flutter entertainment",
+      "candidates": [
+        "FLUTTER ENTERTAINMENT PLC",
+        "Flutter Entertainment",
+        "Flutter Entertainment Inc.",
+        "Flutter Entertainment Inc",
+        "Flutter Entertainment Corp.",
+        "Flutter Entertainment Corporation",
+        "Flutter Entertainment Ltd.",
+        "Flutter Entertainment Holdings",
+        "Flutter Entertainment Group",
+        "FLUTTER ENTERTAINMENT CORP"
+      ]
+    },
+    {
+      "ticker": "OGN",
+      "legal_name": "ORGANON",
+      "base": "organon",
+      "candidates": [
+        "ORGANON",
+        "Organon Inc.",
+        "Organon Inc",
+        "Organon Corp.",
+        "Organon Corporation",
+        "Organon Ltd.",
+        "Organon Holdings",
+        "Organon Group",
+        "ORGANON CORP"
+      ]
+    },
+    {
+      "ticker": "IDXX",
+      "legal_name": "IDEXX LABORATORIES INC",
+      "base": "idexx laboratories",
+      "candidates": [
+        "IDEXX LABORATORIES INC",
+        "Idexx Laboratories",
+        "Idexx Laboratories Inc.",
+        "Idexx Laboratories Corp.",
+        "Idexx Laboratories Corporation",
+        "Idexx Laboratories Ltd.",
+        "Idexx Laboratories Holdings",
+        "Idexx Laboratories Group",
+        "IDEXX LABORATORIES CORP"
+      ]
+    },
+    {
+      "ticker": "HALO",
+      "legal_name": "HALOZYME THERAPEUTICS INC",
+      "base": "halozyme therapeutics",
+      "candidates": [
+        "HALOZYME THERAPEUTICS INC",
+        "Halozyme Therapeutics",
+        "Halozyme Therapeutics Inc.",
+        "Halozyme Therapeutics Corp.",
+        "Halozyme Therapeutics Corporation",
+        "Halozyme Therapeutics Ltd.",
+        "Halozyme Therapeutics Holdings",
+        "Halozyme Therapeutics Group",
+        "HALOZYME THERAPEUTICS CORP"
+      ]
+    },
+    {
+      "ticker": "BDX",
+      "legal_name": "BECTON DICKINSON",
+      "base": "becton dickinson",
+      "candidates": [
+        "BECTON DICKINSON",
+        "Becton Dickinson Inc.",
+        "Becton Dickinson Inc",
+        "Becton Dickinson Corp.",
+        "Becton Dickinson Corporation",
+        "Becton Dickinson Ltd.",
+        "Becton Dickinson Holdings",
+        "Becton Dickinson Group",
+        "BECTON DICKINSON CORP"
+      ]
+    },
+    {
+      "ticker": "GNRC",
+      "legal_name": "GENERAC HOLDINGS INC",
+      "base": "generac",
+      "candidates": [
+        "GENERAC HOLDINGS INC",
+        "Generac",
+        "Generac Inc.",
+        "Generac Inc",
+        "Generac Corp.",
+        "Generac Corporation",
+        "Generac Ltd.",
+        "Generac Holdings",
+        "Generac Group",
+        "GENERAC CORP"
+      ]
+    },
+    {
+      "ticker": "ALSN",
+      "legal_name": "ALLISON TRANSMISSION HOLDINGS INC",
+      "base": "allison transmission",
+      "candidates": [
+        "ALLISON TRANSMISSION HOLDINGS INC",
+        "Allison Transmission",
+        "Allison Transmission Inc.",
+        "Allison Transmission Inc",
+        "Allison Transmission Corp.",
+        "Allison Transmission Corporation",
+        "Allison Transmission Ltd.",
+        "Allison Transmission Holdings",
+        "Allison Transmission Group",
+        "ALLISON TRANSMISSION CORP"
+      ]
+    },
+    {
+      "ticker": "SN",
+      "legal_name": "SHARKNINJA INC",
+      "base": "sharkninja",
+      "candidates": [
+        "SHARKNINJA INC",
+        "Sharkninja",
+        "Sharkninja Inc.",
+        "Sharkninja Corp.",
+        "Sharkninja Corporation",
+        "Sharkninja Ltd.",
+        "Sharkninja Holdings",
+        "Sharkninja Group",
+        "SHARKNINJA CORP"
+      ]
+    },
+    {
+      "ticker": "VNT",
+      "legal_name": "VONTIER CORP",
+      "base": "vontier",
+      "candidates": [
+        "VONTIER CORP",
+        "Vontier",
+        "Vontier Inc.",
+        "Vontier Inc",
+        "Vontier Corp.",
+        "Vontier Corporation",
+        "Vontier Ltd.",
+        "Vontier Holdings",
+        "Vontier Group"
+      ]
+    },
+    {
+      "ticker": "MSCI",
+      "legal_name": "MSCI INC",
+      "base": "msci",
+      "candidates": [
+        "MSCI INC",
+        "Msci",
+        "Msci Inc.",
+        "Msci Corp.",
+        "Msci Corporation",
+        "Msci Ltd.",
+        "Msci Holdings",
+        "Msci Group",
+        "MSCI CORP"
+      ]
+    },
+    {
+      "ticker": "CNH",
+      "legal_name": "CNH INDUSTRIAL N.V. NV",
+      "base": "cnh industrial n v",
+      "candidates": [
+        "CNH INDUSTRIAL N.V. NV",
+        "Cnh Industrial N V",
+        "Cnh Industrial N V Inc.",
+        "Cnh Industrial N V Inc",
+        "Cnh Industrial N V Corp.",
+        "Cnh Industrial N V Corporation",
+        "Cnh Industrial N V Ltd.",
+        "Cnh Industrial N V Holdings",
+        "Cnh Industrial N V Group",
+        "CNH INDUSTRIAL N V CORP"
+      ]
+    },
+    {
+      "ticker": "ZBH",
+      "legal_name": "ZIMMER BIOMET HOLDINGS INC",
+      "base": "zimmer biomet",
+      "candidates": [
+        "ZIMMER BIOMET HOLDINGS INC",
+        "Zimmer Biomet",
+        "Zimmer Biomet Inc.",
+        "Zimmer Biomet Inc",
+        "Zimmer Biomet Corp.",
+        "Zimmer Biomet Corporation",
+        "Zimmer Biomet Ltd.",
+        "Zimmer Biomet Holdings",
+        "Zimmer Biomet Group",
+        "ZIMMER BIOMET CORP"
+      ]
+    },
+    {
+      "ticker": "TDY",
+      "legal_name": "TELEDYNE TECHNOLOGIES INC",
+      "base": "teledyne technologies",
+      "candidates": [
+        "TELEDYNE TECHNOLOGIES INC",
+        "Teledyne Technologies",
+        "Teledyne Technologies Inc.",
+        "Teledyne Technologies Corp.",
+        "Teledyne Technologies Corporation",
+        "Teledyne Technologies Ltd.",
+        "Teledyne Technologies Holdings",
+        "Teledyne Technologies Group",
+        "TELEDYNE TECHNOLOGIES CORP"
+      ]
+    },
+    {
+      "ticker": "DE",
+      "legal_name": "DEERE",
+      "base": "deere",
+      "candidates": [
+        "DEERE",
+        "Deere Inc.",
+        "Deere Inc",
+        "Deere Corp.",
+        "Deere Corporation",
+        "Deere Ltd.",
+        "Deere Holdings",
+        "Deere Group",
+        "DEERE CORP"
+      ]
+    },
+    {
+      "ticker": "GMED",
+      "legal_name": "GLOBUS MEDICAL INC CLASS A",
+      "base": "globus medical",
+      "candidates": [
+        "GLOBUS MEDICAL INC CLASS A",
+        "Globus Medical",
+        "Globus Medical Inc.",
+        "Globus Medical Inc",
+        "Globus Medical Corp.",
+        "Globus Medical Corporation",
+        "Globus Medical Ltd.",
+        "Globus Medical Holdings",
+        "Globus Medical Group",
+        "GLOBUS MEDICAL CORP"
+      ]
+    },
+    {
+      "ticker": "MTD",
+      "legal_name": "METTLER TOLEDO INC",
+      "base": "mettler toledo",
+      "candidates": [
+        "METTLER TOLEDO INC",
+        "Mettler Toledo",
+        "Mettler Toledo Inc.",
+        "Mettler Toledo Corp.",
+        "Mettler Toledo Corporation",
+        "Mettler Toledo Ltd.",
+        "Mettler Toledo Holdings",
+        "Mettler Toledo Group",
+        "METTLER TOLEDO CORP"
+      ]
+    },
+    {
+      "ticker": "NEU",
+      "legal_name": "NEWMARKET CORP",
+      "base": "newmarket",
+      "candidates": [
+        "NEWMARKET CORP",
+        "Newmarket",
+        "Newmarket Inc.",
+        "Newmarket Inc",
+        "Newmarket Corp.",
+        "Newmarket Corporation",
+        "Newmarket Ltd.",
+        "Newmarket Holdings",
+        "Newmarket Group"
+      ]
+    },
+    {
+      "ticker": "HON",
+      "legal_name": "HONEYWELL INTERNATIONAL INC",
+      "base": "honeywell international",
+      "candidates": [
+        "HONEYWELL INTERNATIONAL INC",
+        "Honeywell International",
+        "Honeywell International Inc.",
+        "Honeywell International Corp.",
+        "Honeywell International Corporation",
+        "Honeywell International Ltd.",
+        "Honeywell International Holdings",
+        "Honeywell International Group",
+        "HONEYWELL INTERNATIONAL CORP"
+      ]
+    },
+    {
+      "ticker": "AGCO",
+      "legal_name": "AGCO CORP",
+      "base": "agco",
+      "candidates": [
+        "AGCO CORP",
+        "Agco",
+        "Agco Inc.",
+        "Agco Inc",
+        "Agco Corp.",
+        "Agco Corporation",
+        "Agco Ltd.",
+        "Agco Holdings",
+        "Agco Group"
+      ]
+    },
+    {
+      "ticker": "VLTO",
+      "legal_name": "VERALTO CORP",
+      "base": "veralto",
+      "candidates": [
+        "VERALTO CORP",
+        "Veralto",
+        "Veralto Inc.",
+        "Veralto Inc",
+        "Veralto Corp.",
+        "Veralto Corporation",
+        "Veralto Ltd.",
+        "Veralto Holdings",
+        "Veralto Group"
+      ]
+    },
+    {
+      "ticker": "MMM",
+      "legal_name": "3M",
+      "base": "3m",
+      "candidates": [
+        "3M",
+        "3m Inc.",
+        "3m Inc",
+        "3m Corp.",
+        "3m Corporation",
+        "3m Ltd.",
+        "3m Holdings",
+        "3m Group",
+        "3M CORP"
+      ]
+    },
+    {
+      "ticker": "BAX",
+      "legal_name": "BAXTER INTERNATIONAL INC",
+      "base": "baxter international",
+      "candidates": [
+        "BAXTER INTERNATIONAL INC",
+        "Baxter International",
+        "Baxter International Inc.",
+        "Baxter International Corp.",
+        "Baxter International Corporation",
+        "Baxter International Ltd.",
+        "Baxter International Holdings",
+        "Baxter International Group",
+        "BAXTER INTERNATIONAL CORP"
+      ]
+    }
+  ]
+}

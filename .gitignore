@@ -21,7 +21,11 @@ data/manifest_*.json
 data/manifest_*.jsonl
 data/manifest_*.json.lock
 data/manifest_*.jsonl.lock
+data/iwb_holdings_raw.csv
+data/universe_r1000_raw.json
 !data/manifest_global.json
+!data/universe_r1000_rd.json
+!data/assignee_candidates.json
 data/oracle_*
 data/dryrun_*
 data/severity_classify_*
