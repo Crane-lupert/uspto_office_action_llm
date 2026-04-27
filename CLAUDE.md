@@ -1,5 +1,12 @@
 # Project C2 — USPTO Office Action Rejection LLM
 
+> **🛑 KILLED 2026-04-27** — data-validity input-layer block (axis 3 OA *text body* ID.me-walled by USPTO ODP migration; user declined ID.me path). See [`ABANDONED.md`](ABANDONED.md) and postmortem at `d:/vscode/meta-harness/audits/2026-04-27-uspto-office-action-llm-killed-postmortem.md`.
+> Reusable assets: 9 src modules + 87/87 tests + Cotropia channel-direction spec. lift to next repo.
+> Final commit chain: `0eb4bce` (Day 1) → `04943a0` → `37c0f8d` → `5ae97f6` → `afaf7fb` (Day 5) → kill commit.
+> Reactivation requires: ID.me verification, OR a new anonymous bulk OA-text path, OR scope change to Cotropia-replication-only (separate repo).
+
+---
+
 > USPTO office action rejection text (특허 출원에 대한 거절 사유 자유 텍스트, 매년 ~80만 발행) LLM 으로 *rejection severity* 분류 → R&D-intensive 회사의 future patent grant 확률 + stock price 영향. Cotropia 2025 (JELS) 의 *financial extension*. Y-replacement portfolio 의 **methodology pod** weapon, launched 2026-04-27. **daemon-free** (Gate F ✓).
 >
 > Reference validation: `d:/vscode/meta-harness/audits/2026-04-27-uspto-office-action-reference-validation.md`. Phase 0 plan: `d:/vscode/meta-harness/audits/2026-04-27-project-uspto-office-action-phase0-plan.md`. Overnight prompt: `d:/vscode/meta-harness/audits/2026-04-27-project-uspto-office-action-overnight-start-prompt.md`.

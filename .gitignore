@@ -33,6 +33,5 @@ data/cotropia_baseline.json
 !data/assignee_candidates.json
 !data/oracle_n20.md
 RESUMABLE.md
-ABANDONED.md
 checkpoints/
 .streamlit/secrets.toml

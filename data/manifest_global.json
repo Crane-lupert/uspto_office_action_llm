@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "uspto_office_action_llm",
   "project_full_name": "Project C2 — USPTO Office Action Rejection LLM",
-  "phase": "Phase 0",
+  "phase": "KILLED",
   "day": 5,
   "launched_at": "2026-04-27T00:00:00+09:00",
-  "last_synced": "2026-04-27T09:50:00+0900",
-  "current_task": "Day 5 EOD - code complete; external user provisioning required (ODP + OpenRouter API keys)",
+  "last_synced": "2026-04-27T10:30:00+09:00",
+  "current_task": "KILLED — see postmortem",
   "daemon_free": true,
   "gate_f_verified": true,
   "openrouter_project": "uspto_office_action_llm",
@@ -24,7 +24,7 @@
   "phase1_critical_gate_day": 17,
   "phase1_cotropia_incremental_sharpe_min": 0.3,
   "hard_cap_day": 21,
-  "next_action": "AFTER user provisioning: Day 5 actual fetch (PAIR ~50K target) + Day 6 LLM batch (oracle Fleiss kappa)",
+  "next_action": null,
   "resumable_path": "RESUMABLE.md",
   "day1_self_audit": "audits/self_audit_day1_2026-04-27.md",
   "day1_checkpoint": "../portfolio-coordination/checkpoints/2026-04-27/uspto_office_action_llm.md",
@@ -43,5 +43,10 @@
     "04943a0",
     "37c0f8d",
     "5ae97f6"
-  ]
+  ],
+  "status": "killed",
+  "killed_at": "2026-04-27T10:30:00+09:00",
+  "killed_reason": "data-validity input-layer block — axis 3 OA text body ID.me-walled (USPTO ODP migration), user declined ID.me path",
+  "postmortem": "d:/vscode/meta-harness/audits/2026-04-27-uspto-office-action-llm-killed-postmortem.md",
+  "abandoned_md": "ABANDONED.md"
 }
