@@ -3,10 +3,10 @@
   "project": "uspto_office_action_llm",
   "project_full_name": "Project C2 — USPTO Office Action Rejection LLM",
   "phase": "Phase 0",
-  "day": 4,
+  "day": 5,
   "launched_at": "2026-04-27T00:00:00+09:00",
-  "last_synced": "2026-04-27T09:30:00+0900",
-  "current_task": "Day 4 EOD complete - severity prompt + ensemble client + fleiss + oracle 10/20 + 73 tests",
+  "last_synced": "2026-04-27T09:50:00+0900",
+  "current_task": "Day 5 EOD - code complete; external user provisioning required (ODP + OpenRouter API keys)",
   "daemon_free": true,
   "gate_f_verified": true,
   "openrouter_project": "uspto_office_action_llm",
@@ -24,12 +24,24 @@
   "phase1_critical_gate_day": 17,
   "phase1_cotropia_incremental_sharpe_min": 0.3,
   "hard_cap_day": 21,
-  "next_action": "Day 5: ODP API key task #0 (user prereq) + CAR/return join module + end-to-end pipeline orchestrator",
+  "next_action": "AFTER user provisioning: Day 5 actual fetch (PAIR ~50K target) + Day 6 LLM batch (oracle Fleiss kappa)",
   "resumable_path": "RESUMABLE.md",
   "day1_self_audit": "audits/self_audit_day1_2026-04-27.md",
   "day1_checkpoint": "../portfolio-coordination/checkpoints/2026-04-27/uspto_office_action_llm.md",
   "phase0_trigger_5_scoop_log": "analysis/scoop_check_2026-04-27.md",
   "cotropia_baseline_spec": "analysis/cotropia_baseline_spec.md",
   "universe_n_firms": 250,
-  "universe_path": "data\\universe_r1000_rd.json"
+  "universe_path": "data\\universe_r1000_rd.json",
+  "stop_reason": "external 30+ min block per overnight prompt - 2 user-side API keys outstanding",
+  "external_prereqs": [
+    "USPTO_ODP_API_KEY (data.uspto.gov)",
+    "OPENROUTER_API_KEY (openrouter.ai)"
+  ],
+  "cumulative_tests": 87,
+  "cumulative_commits": [
+    "0eb4bce",
+    "04943a0",
+    "37c0f8d",
+    "5ae97f6"
+  ]
 }
